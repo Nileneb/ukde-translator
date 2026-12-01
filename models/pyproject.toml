@@ -4,7 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.11,<3.13"
 dependencies = [
   "ctranslate2>=4.5",
-  "transformers>=4.44,<5",
+  "transformers>=5.10",
   "sentencepiece",
   "sacremoses",
   "torch",
