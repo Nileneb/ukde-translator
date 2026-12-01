@@ -1,0 +1,38 @@
+name: Übersetzung prüfen / Перевірка перекладу
+description: Falsche oder ungeschickte Übersetzung melden · Повідомити про неправильний переклад
+labels: ["übersetzung"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke! Du musst nicht alle Felder ausfüllen. · Дякуємо! Не обов'язково заповнювати всі поля.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Wo? / Де?
+      options:
+        - App (Übersetzung) / Застосунок
+        - Pflege-Glossar (glossar.tsv) / Глосарій
+        - Testsätze (testset.tsv) / Тестові речення
+        - Wegweiser im README / Довідник
+        - Anderes / Інше
+  - type: textarea
+    id: source
+    attributes:
+      label: Originaltext / Оригінал
+      placeholder: "z. B. Der Patient muss nüchtern bleiben."
+  - type: textarea
+    id: wrong
+    attributes:
+      label: Falsche Übersetzung / Неправильний переклад
+  - type: textarea
+    id: right
+    attributes:
+      label: Richtige Übersetzung / Правильний переклад
+      validations:
+        required: true
+  - type: input
+    id: background
+    attributes:
+      label: Dein Hintergrund (optional) / Твій досвід (необов'язково)
+      placeholder: "z. B. Pflegefachkraft, zweisprachig aufgewachsen, Dolmetscherin"

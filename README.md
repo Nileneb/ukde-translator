@@ -6,6 +6,7 @@
 
 - [Wegweiser: Als Pflegekraft in Deutschland arbeiten](#wegweiser-als-pflegekraft-in-deutschland-arbeiten)
 - [Довідник: робота медсестрою в Німеччині](#довідник-робота-медсестрою-в-німеччині)
+- [Mitmachen: Übersetzungen prüfen / Допоможіть перевірити переклад](#mitmachen-übersetzungen-prüfen--допоможіть-перевірити-переклад)
 - [Technik](#technik) · [Lizenzen](#lizenzen)
 
 ---
@@ -13,6 +14,7 @@
 ## Wegweiser: Als Pflegekraft in Deutschland arbeiten
 
 > Stand: Dezember 2026. Allgemeine Orientierung, keine Rechtsberatung. Verbindlich entscheiden die zuständigen Behörden.
+> Die ukrainische Fassung ist noch **nicht von Muttersprachler:innen geprüft**. [Hilf mit!](#mitmachen-übersetzungen-prüfen--допоможіть-перевірити-переклад)
 
 ### 1. Aufenthalt und Arbeitserlaubnis
 - Wer aus der Ukraine geflüchtet ist, bekommt **vorübergehenden Schutz nach § 24 AufenthG**. Die EU hat ihn bis **4. März 2028** verlängert.
@@ -48,15 +50,27 @@ Kostenlose Beratung: [Anerkennung in Deutschland](https://www.anerkennung-in-deu
 - **Wohnung und Job sind zwei getrennte Verträge.** Kündigst du den Job, darfst du deshalb nicht die Wohnung verlieren, und umgekehrt.
 - **Rückzahlungsklauseln** (z. B. für Sprachkurse) sind nur in engen Grenzen erlaubt und oft unwirksam. Lass sie prüfen.
 
-### 4. Warnzeichen unseriöser Anbieter
-- Geld **vorab**: Gebühren, „Bearbeitung“, „Visum“, „Garantie“.
-- Pass, Diplom oder Bankkarte sollen bei ihnen „sicher verwahrt“ werden.
-- Wohnung nur zusammen mit dem Job, Miete wird direkt vom Lohn abgezogen, Schulden beim Vermittler.
-- Kein schriftlicher Vertrag, kein Vertrag auf Ukrainisch, Druck nach dem Motto „heute unterschreiben oder der Platz ist weg“.
-- Versprechen wie „**sofort Fachkraft**, 4.000 € netto“ ohne Anerkennung.
-- Kontakt nur über Messenger oder Dating-Apps, kein Impressum, keine Firmenadresse.
-- **Heirat** als „schnelle Lösung“ für Aufenthalt oder Job. Für Ukrainer:innen ist das **nicht nötig**, du hast mit § 24 schon ein Aufenthaltsrecht.
-- Du darfst nicht allein telefonieren, dein Handy wird kontrolliert, du wirst isoliert.
+### 4. ⚠️ Warnzeichen: Hier stimmt etwas nicht!
+
+> [!CAUTION]
+> **Das ist nicht normal, vieles davon ist in Deutschland verboten.** Wenn dir auch nur **eines** davon passiert:
+>
+> - Geld **vorab**: Gebühren, „Bearbeitung“, „Visum“, „Garantie“. Eine Vermittlung darf von dir **kein Geld im Voraus** verlangen (§ 296 SGB III).
+> - Pass, Diplom oder Bankkarte sollen bei ihnen „sicher verwahrt“ werden.
+> - Wohnung nur zusammen mit dem Job, Miete wird direkt vom Lohn abgezogen, Schulden beim Vermittler.
+> - Kein schriftlicher Vertrag, kein Vertrag auf Ukrainisch, Druck nach dem Motto „heute unterschreiben oder der Platz ist weg“.
+> - Versprechen wie „**sofort Fachkraft**, 4.000 € netto“ ohne Anerkennung.
+> - Kontakt nur über Messenger oder Dating-Apps, kein Impressum, keine Firmenadresse.
+> - **Heirat** als „schnelle Lösung“ für Aufenthalt oder Job. Für Ukrainer:innen ist das **nicht nötig**, du hast mit § 24 schon ein Aufenthaltsrecht.
+> - Du darfst nicht allein telefonieren, dein Handy wird kontrolliert, du wirst isoliert.
+>
+> **Dann sofort:**
+> 1. **Nichts unterschreiben, nichts bezahlen, keine Dokumente abgeben.**
+> 2. **Anrufen**, kostenlos, anonym, rund um die Uhr, auch auf Ukrainisch: **Hilfetelefon 08000 116 016**.
+> 3. Bei Gefahr, Drohung oder Gewalt: **Polizei 110**.
+> 4. Bei Fragen zu Vertrag oder Lohn: [Faire Integration](https://www.faire-integration.de) (kostenlose Beratung, mehrsprachig).
+>
+> Die Beratung ist **anonym**. Dein Aufenthaltsrecht nach § 24 hängt **nicht** an diesem Job oder dieser Agentur.
 
 Positiv erkennbar: das staatliche Gütesiegel [**„Faire Anwerbung Pflege Deutschland“**](https://www.faire-anwerbung-pflege-deutschland.de) (Arbeitgeber zahlt, Pflegekraft zahlt nichts).
 
@@ -75,6 +89,7 @@ Positiv erkennbar: das staatliche Gütesiegel [**„Faire Anwerbung Pflege Deuts
 ## Довідник: робота медсестрою в Німеччині
 
 > Станом на грудень 2026 року. Загальна орієнтація, не юридична консультація. Остаточні рішення ухвалюють відповідні органи.
+> Український текст ще **не перевірили носії мови**. Якщо бачиш помилку, [допоможи нам](#mitmachen-übersetzungen-prüfen--допоможіть-перевірити-переклад)!
 
 ### 1. Перебування та дозвіл на роботу
 - Особи, які втекли з України, отримують **тимчасовий захист за § 24 AufenthG**. ЄС продовжив його до **4 березня 2028 року**.
@@ -110,15 +125,27 @@ Positiv erkennbar: das staatliche Gütesiegel [**„Faire Anwerbung Pflege Deuts
 - **Житло і робота — це два окремі договори.** Якщо ти звільняєшся з роботи, ти не повинна через це втратити житло, і навпаки.
 - **Умови про повернення витрат** (наприклад, за мовні курси) дозволені лише в чітких межах і часто недійсні. Покажи їх фахівцеві.
 
-### 4. Ознаки несумлінних посередників
-- Гроші **наперед**: «збір», «оформлення», «віза», «гарантія».
-- Паспорт, диплом або банківську картку пропонують «зберігати» в них.
-- Житло лише разом із роботою, оренду вираховують із зарплати, борги перед посередником.
-- Немає письмового договору або договору українською, тиск на кшталт «підпиши сьогодні, бо місце зникне».
-- Обіцянки на зразок «**одразу медсестрою**, 4 000 € чистими» без визнання диплома.
-- Контакт лише через месенджери чи сайти знайомств, немає адреси фірми та Impressum.
-- **Шлюб** як «швидке рішення» для перебування чи роботи. Для українок це **не потрібно**: за § 24 у тебе вже є право на перебування.
-- Тобі не дають телефонувати наодинці, контролюють телефон, ізолюють.
+### 4. ⚠️ Тривожні ознаки: тут щось не так!
+
+> [!CAUTION]
+> **Це не норма, багато з цього в Німеччині заборонено.** Якщо з тобою трапилося хоча б **одне** з цього:
+>
+> - Гроші **наперед**: «збір», «оформлення», «віза», «гарантія». Посередник **не має права брати з тебе гроші наперед** (§ 296 SGB III).
+> - Паспорт, диплом або банківську картку пропонують «зберігати» в них.
+> - Житло лише разом із роботою, оренду вираховують із зарплати, борги перед посередником.
+> - Немає письмового договору або договору українською, тиск на кшталт «підпиши сьогодні, бо місце зникне».
+> - Обіцянки на зразок «**одразу медсестрою**, 4 000 € чистими» без визнання диплома.
+> - Контакт лише через месенджери чи сайти знайомств, немає адреси фірми та Impressum.
+> - **Шлюб** як «швидке рішення» для перебування чи роботи. Для українок це **не потрібно**: за § 24 у тебе вже є право на перебування.
+> - Тобі не дають телефонувати наодинці, контролюють телефон, ізолюють.
+>
+> **Тоді негайно:**
+> 1. **Нічого не підписуй, нічого не плати, не віддавай документи.**
+> 2. **Телефонуй** безкоштовно, анонімно, цілодобово, також українською: **Hilfetelefon 08000 116 016**.
+> 3. Якщо є небезпека, погрози чи насильство: **поліція 110**.
+> 4. Питання щодо договору чи зарплати: [Faire Integration](https://www.faire-integration.de) (безкоштовна консультація кількома мовами).
+>
+> Консультація **анонімна**. Твоє право на перебування за § 24 **не залежить** від цієї роботи чи агенції.
 
 Добрий знак: державний знак якості [**«Faire Anwerbung Pflege Deutschland»**](https://www.faire-anwerbung-pflege-deutschland.de) (платить роботодавець, медсестра не платить нічого).
 
@@ -133,6 +160,27 @@ Positiv erkennbar: das staatliche Gütesiegel [**„Faire Anwerbung Pflege Deuts
 | Загальна інформація для українців | Уряд Німеччини | [germany4ukraine.de](https://www.germany4ukraine.de) |
 
 Quellen / Джерела: [EU-Verlängerung § 24 (Der Paritätische)](https://www.der-paritaetische.de/alle-meldungen/eu-kommission-und-eu-mitgliedstaaten-einigen-sich-auf-verlaengerung-des-voruebergehenden-schutzes-fuer-gefluechtete-aus-der-ukraine-bis-zum-04-maerz-2028/), [Pflegemindestlohn (Bundesregierung)](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-altenpflege-steigt-2216632), [§ 296 SGB III](https://www.gesetze-im-internet.de/sgb_3/__296.html), [Hilfetelefon – Infoblatt Ukraine](https://www.laekh.de/fileadmin/user_upload/Aktuelles/Ukrainehilfe/Hilfetelefon_Infoblatt_gefluechtete_Frauen_Ukraine.pdf), [LAGeSo Berlin – ukrainische Fachkräfte](https://www.berlin.de/lageso/gesundheit/berufe-im-gesundheitswesen/ausbildung-ausserhalb-der-europaeischen-union-drittstaat/information_ukrainische_fachkraefte_deutsch.pdf), [Verzicht auf Gleichwertigkeitsprüfung](https://www.medizin.jobs/magazin/ratgeber/verzicht-gleichwertigkeitspruefung-pflege).
+
+---
+
+## Mitmachen: Übersetzungen prüfen / Допоможіть перевірити переклад
+
+**DE:** Diese App und der Wegweiser sind ehrenamtlich entstanden. Niemand im Team spricht **Deutsch und Ukrainisch** gleichzeitig: Das Ukrainische kommt von einem Übersetzungsmodell und ist noch nicht muttersprachlich geprüft. Gerade Pflege-Fachbegriffe übersetzen Maschinen oft falsch (z. B. „Sondenkost“ oder „nüchtern“), und ein Fehler kann hier Patient:innen gefährden.
+
+Wir suchen **zweisprachige Menschen** (Deutsch + Ukrainisch), am liebsten mit Pflege- oder Medizinerfahrung, und **Vereine, Beratungsstellen und Pflegeschulen**, die mit ukrainischen Pflegekräften arbeiten. Schon 30 Minuten helfen. Was zu prüfen ist:
+
+| Was | Datei |
+|---|---|
+| Pflege-Glossar, ca. 250 Begriffe DE → UK | [`data/pflege/glossar.tsv`](data/pflege/glossar.tsv) |
+| Testsätze aus dem Pflegealltag | [`data/pflege/testset.tsv`](data/pflege/testset.tsv) |
+| Der ukrainische Wegweiser oben | [README.md](#довідник-робота-медсестрою-в-німеччині) |
+| Die App selbst: Was wird falsch übersetzt? | [Releases](https://github.com/Nileneb/ukde-translator/releases) |
+
+Rückmeldung bitte als [Issue auf GitHub](https://github.com/Nileneb/ukde-translator/issues/new?template=uebersetzung.yml) oder per E-Mail an **bene@linn.games**, gern auch formlos, als Foto oder Liste. Wer möchte, wird hier namentlich als Prüfer:in genannt.
+
+**UK:** Цей застосунок і довідник створені на волонтерських засадах. Ніхто в команді не володіє **одночасно німецькою та українською**: український текст створила програма-перекладач, його ще не перевірили носії мови. Особливо медичні терміни машини часто перекладають неправильно, а помилка тут може зашкодити пацієнтам.
+
+Ми шукаємо **людей, які володіють обома мовами** (німецькою та українською), найкраще з досвідом у медицині чи догляді, а також **громадські організації, консультаційні центри та школи догляду**, що працюють з українськими медсестрами. Навіть 30 хвилин дуже допоможуть. Файли для перевірки — у таблиці вище. Відгуки надсилай через [GitHub](https://github.com/Nileneb/ukde-translator/issues/new?template=uebersetzung.yml) або на **bene@linn.games**, у будь-якій формі: список, фото, кілька речень.
 
 ---
 
