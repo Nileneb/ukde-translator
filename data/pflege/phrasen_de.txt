@@ -1,0 +1,298 @@
+ATS Strümpfe anziehen/ausziehen
+Absaugen, oral
+Absauggerät, Filterwechsel
+Absauggerät, Schlauch desinfizieren
+Administratives
+Anorectal continence, function (observable entity)
+Anwendung Ultraschallvernebler
+Atemwegszugang
+Atmung
+Atmung (qualitativ)
+Atmungsunterstützung
+Auffälliges Verhalten
+Aufräumen des Zimmers (Bett)
+Aufräumen des Zimmers (Ernährungspumpe)
+Aufräumen des Zimmers (Geri / Rollstuhl)
+Aufräumen des Zimmers (Kleiderschrank)
+Aufräumen des Zimmers (Kühlschrank)
+Aufräumen des Zimmers (Nachtschrank)
+Aufräumen des Zimmers, Einfach
+Aufstehen / zu Bett gehen
+Baden
+Beatmung vorhanden
+Befüllung Mundpflegesets
+Behavior observable (observable entity) : Precondition (attribute) = Abnormal behavior (finding)
+Behinderung vorhanden
+Bekleidung aussuchen
+Bekleidungswechsel Oberkörper
+Bekleidungswechsel Unterkörper
+Benachrichtigung An-/Zugehörige
+Benachrichtigung erfolgt
+Bett beziehen teilweise
+Bett beziehen vollständig
+Bewegen & Gehen
+Bewusstsein
+Bewusstsein / Orientierung
+Bewusstseinslage
+Bladder control, function (observable entity)
+Blasenspülung
+Bowels: fully continent (finding)
+Bowels: occasional accident (finding)
+Brille anziehen / ausziehen
+Brille reinigen
+Brille, Kontrolle / Wartung / Reparatur
+Clinical finding (finding) : Associated with (attribute) = Clean intermittent self-catheterization (procedure)
+Clinical finding (finding) : Associated with (attribute) = Evacuation of gastrointestinal tract contents (procedure)
+Clinical finding (finding) : Associated with (attribute) = Insertion of flatus tube into rectum (procedure)
+Clinical finding (finding) : Associated with (attribute) = Manual evacuation of feces from rectum (procedure)
+Cognitive function: awareness (observable entity)
+Colostomy present (finding)
+Coma (disorder)
+Continent of urine (finding)
+Darmentleerung (sonstige)
+Darmrohr
+Defecation observable (observable entity) : Time aspect (attribute) = Definite time (qualifier value)
+Denken & Sprechen
+Diabeteskost
+Drowsy (finding)
+Duschen
+ERGO 10 Minuten Aktivierung
+ERGO Ausflüge
+ERGO Backen, einzeln
+ERGO Basteln, Malen, Gestaltung
+ERGO Basteln, einzeln
+ERGO Einzelgespräch
+ERGO Feste / Feiertagsgestaltung
+ERGO Frühstücksrunde
+ERGO Geburtstagsfeier / Kaffee
+ERGO Gedächtnistraining, Einzel
+ERGO Gedächtnistraining, Gruppe
+ERGO Gesellschaftsspiele, Kognitive Spiele
+ERGO Gesprächskreis, Zeitungsrunde
+ERGO Gottesdienst
+ERGO Gymnastik, Bewegung, Sitztanz
+ERGO Kegeln
+ERGO Kochen, Backen
+ERGO Kochen, einzeln
+ERGO Malen, einzeln
+ERGO Mobilisation (Durchbewegen)
+ERGO Musik, Singen
+ERGO Singen/Musizieren, einzeln
+ERGO Spaziergang, einzeln
+ERGO Spaziergänge, Einzeln
+ERGO Spaziergänge, Gruppe
+ERGO Video- / Filmvorführung
+ERGO Vorlese, Einzeln
+ERGO Vorlese- / Lesegruppe / Buchbesprechung
+ERGO basale Stimulation
+ERGO hauswirtschaftliche Tätigkeiten, Einzeln
+ERGO hauswirtschaftliche Tätigkeiten, Gruppe
+Eincremen Oberkörper
+Eincremen Unterkörper
+Ernährung
+Ernährungsform
+Essen Anreichen
+Essen servieren
+Essen, Trinken, Pflege
+Familie & Kontakte
+Family notified (situation)
+Finding of route of breathing (finding)
+Fully conscious (finding)
+Fusspflege
+Führen einer Ein- und Ausfuhrbilanz.
+Führen eines Essprotokolls
+Führen eines Trinkprotokolls
+Gehen, Unterstützung beim
+Gehübungen
+Geristuhl, Kontrolle / Wartung / Reparatur
+Gesundheit & Medikamente
+Getränke reichen
+Getränke zur Verfügung stellen
+Gewichtskontrolle
+Grad der Behinderung
+Haarwäsche
+Haarwäsche, Einzeln
+Harnableitung
+Harnkontinenz
+Has free prescriptions - automatic (finding)
+Hörgerät anziehen / ausziehen
+Hörgerät einstellen / justieren
+Hörgerät, Kontrolle / Wartung / Reparatur
+Ileostoma
+Ileostomy present (finding)
+Incontinence of feces (finding)
+Intermittent urinary incontinence (finding)
+Intimpflege
+Isolation
+Isolation empfohlen
+Isolation nicht empfohlen
+Katheterpflege (Subprapubisch)
+Katheterpflege (Transurethral oder DK)
+Klistier verabreichen
+Kolostoma
+Kompressionsverband anlegen / abnehmen
+Kontinenz
+Kontrolle Einstellung Wechseldruckmatratze
+Kontrollgang
+Kostform
+Krankenkassenkarte mitgegeben
+Krankenunterlage wechseln
+Kämmen
+Körperpflege
+Letzte Miktion
+Letzter Stuhlgang
+Medikamente, Anwendung Mundspülung
+Medikamente, Anwendung Salbe/Gel/Lösung in Wundtaschen
+Medikamente, Augensalbe verabreichen
+Medikamente, Badezusatz anwenden
+Medikamente, Brausetablette verabreichen
+Medikamente, Dosieraerosol anwenden
+Medikamente, Infusion s.c.
+Medikamente, Injektion i.m.
+Medikamente, Injektion i.v.
+Medikamente, Injektion subcutan
+Medikamente, Lösung zur äußeren Anwendung
+Medikamente, Pulver verabreichen
+Medikamente, Salbe auftragen
+Medikamente, Spray zur Inhalation anwenden
+Medikamente, Tablette/Kapsel verabreichen
+Medikamente, Transdermales Pflaster wechseln
+Medikamente, Tropfen/Saft verabreichen
+Medikamente, Unterstützung von Inhalation
+Medikamente, Zäpfchen verabreichen
+Medikamente, rectal tube verabreichen
+Mundgerechte Zubereitung, Brote schmieren
+Mundgerechte Zubereitung, klein schneiden
+Mundgerechte Zubereitung, passieren
+Nagelpflege
+Nahrungsaufnahme Sondenkost (Wechsel Wasser / Sondenkost)
+Nahrungsergänzung reichen
+Nasenpflege
+Nephrostomie
+Observable entity (observable entity) : Characterizes (attribute) = Artificial respiration (procedure)
+Observable entity (observable entity) : Characterizes (attribute) = Evacuation of gastrointestinal tract contents (procedure)
+Observable entity (observable entity) : Characterizes (attribute) = Isolation procedure (procedure)
+Observable entity (observable entity): Precondition (attribute) = Prescription payment exemption status (finding)
+Ohrenpflege
+PEG, Verabreichung Sondenkost (500 ml)
+PEG, Verabreichung Wasser (500 ml)
+Patient request observable (observable entity)
+Patientenwunsch
+Prescription payment exemption status (finding) : Has interpretation (attribute) = Absent (qualifier value)
+Prescription payment exemption status (finding) : Has interpretation (attribute) = Undetermined (qualifier value)
+Proph.Dekub. Hohllagerung
+Proph.Dekub. Rückenlagerung
+Proph.Dekub. Seite 30°, links
+Proph.Dekub. Seite 30°, rechts
+Proph.Dekub. Sitzend
+Proph.Dekub., Bewegungsprotokoll
+Proph.Intertrigo
+Proph.Kontr.,
+Proph.Pilz
+Proph.Pneum. A-Lagerung
+Proph.Pneum. I-Lagerung
+Proph.Pneum. T-Lagerung
+Proph.Pneum. V-Lagerung
+Proph.Sturz, Antirutsch Socken anziehen / ausziehen
+Proph.Sturz, Hüftprotektorhose anziehen / ausziehen
+Proph.Sturz, Verwendung von geeignetem Schuhwerk prüfen
+Proph.Sturz, Zimmer auf Stolperfallen kontrollieren
+Prüfung Notwendigkeit Vorlagen Wechsel
+Prüfung Notwendigkeit Windel Wechsel
+Rasieren, nass
+Rasieren, trocken
+Reinigen/Aufräumen des/r Zimmers / Schränke
+Respiratory function (observable entity) : Scale type (attribute) = Qualitative (qualifier value)
+Richten des Bettes
+Rollator, Kontrolle / Wartung / Reparatur
+Rollstuhl, Kontrolle / Wartung / Reparatur
+Route of breathing (observable entity)
+Räumliche Isolation
+Sauerstoffgabe
+Semicoma (disorder)
+Sondenernährung
+Soziales
+Spezielle Mundpflege
+Status unbekannt
+Steckbecken verwenden
+Stehen, Übungen
+Stomabeutel leeren
+Stuhlableitung
+Stuhlkontinenz
+Suprapubic urinary catheter in situ (finding)
+Teilwäsche Hände/Gesicht
+Teilwäsche Oberkörper
+Teilwäsche Unterkörper
+Toilettengang
+Toilettenstuhl, Benutzung des
+Total urinary incontinence (finding)
+Tracheostoma
+Tracheostoma, Druckprüfung Cuff
+Tracheostoma, Reinigung Spezialbürste für Kanüle
+Tracheostoma, Wechsel Außenkanüle
+Tracheostoma, Wechsel Innenkanüle
+Tracheostoma, Wechsel Kanülentrageband
+Tracheostoma, Wechsel Trachealkompressen
+Tracheostoma, Wechsel \"feuchte Nase\"
+Tracheostomy present (finding)
+Transfer
+Treppensteigen
+Umgang mit Schmutzwäsche
+Urinary elimination status (observable entity)
+Urinbeutel leeren
+Urine output observable (observable entity) : Time aspect (attribute) = Definite time (qualifier value)
+Urinflasche, Benutzung der
+Urostoma
+Urostomy present (finding)
+Verband PEG
+Verband Suprapubischer Katheter
+Verbandwechsel
+Verhalten
+Verlassen/Wiederaufsuchen der Einrichtung
+Versorgung von Wunden
+Verteilung frischer Wäsche
+Vitalwerte, BZ-Kontrolle
+Vitalwerte, Pulskontrolle
+Vitalwerte, RR-Kontrolle
+Was kann die Person im Alltag selbst — was braucht Unterstützung?
+Waschschüssel desinfizieren
+Wechsel DK durch das Pflegepersonal
+Wechsel Vorlagen
+Wechsel Windelhose
+Welche Erkrankungen, Medikamente und Wunden sind zu beachten?
+Wer und was gibt der Person Halt — wo droht Einsamkeit?
+Wie bewegt sich die Person — und wo droht ein Sturz?
+Wie erinnert, versteht und verständigt sich die Person?
+Wie sicher und selbstbestimmt lebt die Person im Wohnumfeld?
+Zahnpflege / allgemeine Mundpflege
+Zahnprothesenpflege
+Zeitpunkt der letzten Miktion
+Zeitpunkt des letzten Stuhlgangs
+Zuhause & Sicherheit
+Zusatzkost verabreichen
+Zuzahlungsbefreiung
+atemwegszugang
+atmungsunterstuetzung
+benommen/schläfrig
+ernaehrungsform
+gelegentlich inkontinent
+harnableitung
+harnkontinenz
+intermittierend inkontinent
+intermittierender Selbstkatheterismus
+keine Beatmung
+keine Behinderung
+manuelle Ausräumung
+natürliche Atemwege
+nicht befreit
+nicht erfolgt
+parenteral (total)
+passiert/flüssig
+patientenwunsch
+selbstversorgung
+stuhlableitung
+stuhlkontinenz
+suprapubischer Dauerkatheter
+transurethraler Dauerkatheter
+vollständig inkontinent
+zuzahlungsbefreiung

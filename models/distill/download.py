@@ -1,6 +1,7 @@
 """Fetch the OPUS de-uk parallel corpora used for distillation into cache/opus/<corpus>.{de,uk}."""
 import io
 import json
+import subprocess
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -26,7 +27,9 @@ def fetch(c: dict) -> None:
         return
     print(f"get {name} ({c['alignment_pairs']:,} pairs)", flush=True)
     tmp = OUT / f"{name}.zip"
-    urllib.request.urlretrieve(c["url"], tmp)
+    # WHY: the OPUS object store drops long transfers; curl resumes (-C -) and retries.
+    subprocess.run(["curl", "-sSfL", "--retry", "20", "--retry-all-errors", "-C", "-", "-o", str(tmp), c["url"]],
+                   check=True)
     with zipfile.ZipFile(tmp) as z:
         for member in z.namelist():
             for lang, dst in (("de", de), ("uk", uk)):

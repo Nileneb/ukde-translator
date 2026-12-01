@@ -1,0 +1,217 @@
+# Pflege-Glossar Deutsch → Українська. ENTWURF: von einer muttersprachlichen Pflegekraft zu prüfen.
+# Wird in Prompts zur Erzeugung von Trainingsdaten erzwungen und dient als Nachschlagewerk.
+# Spalten: Bereich<TAB>Deutsch<TAB>Українська<TAB>Hinweis
+Rollen	Pflegefachkraft	медсестра / медбрат (дипломований фахівець з догляду)	Pflegefachfrau = медсестра
+Rollen	Pflegehilfskraft	помічник / помічниця з догляду
+Rollen	Pflegedienstleitung	керівник служби догляду
+Rollen	Wohnbereichsleitung	керівник житлового відділення
+Rollen	Stationsleitung	старша медсестра відділення
+Rollen	Bewohner / Bewohnerin	мешканець / мешканка	im Pflegeheim, NICHT „місцевий житель“
+Rollen	Patient / Patientin	пацієнт / пацієнтка
+Rollen	Angehörige	родичі
+Rollen	gesetzlicher Betreuer	законний опікун
+Rollen	Hausarzt	сімейний лікар
+Rollen	Notarzt	лікар швидкої допомоги
+Rollen	Pflegeheim	будинок для літніх людей / заклад догляду
+Rollen	ambulanter Pflegedienst	служба домашнього догляду
+Rollen	Station	відділення
+Dienst	Frühdienst	рання зміна
+Dienst	Spätdienst	пізня зміна
+Dienst	Nachtdienst	нічна зміна
+Dienst	Übergabe	передача зміни
+Dienst	Dienstplan	графік змін
+Dienst	Visite	обхід лікаря
+Dienst	Pflegedokumentation	документація догляду
+Dienst	Pflegebericht	звіт про догляд
+Dienst	Pflegeplanung	планування догляду
+Dienst	Pflegegrad	ступінь потреби в догляді
+Dienst	Klingel / klingeln	дзвінок виклику / дзвонити
+Vitalzeichen	Vitalzeichen / Vitalwerte	життєві показники
+Vitalzeichen	Blutdruck	артеріальний тиск
+Vitalzeichen	Blutdruck messen	виміряти тиск
+Vitalzeichen	Puls	пульс
+Vitalzeichen	Körpertemperatur	температура тіла
+Vitalzeichen	Fieber	гарячка / підвищена температура
+Vitalzeichen	Atemfrequenz	частота дихання
+Vitalzeichen	Sauerstoffsättigung	сатурація кисню
+Vitalzeichen	Blutzucker	рівень цукру в крові
+Vitalzeichen	Blutzucker messen	виміряти рівень цукру
+Vitalzeichen	Unterzucker	гіпоглікемія / низький цукор
+Vitalzeichen	Überzucker	гіперглікемія / високий цукор
+Vitalzeichen	Körpergewicht	вага тіла
+Vitalzeichen	Trinkmenge	кількість випитої рідини
+Vitalzeichen	Ein- und Ausfuhr / Bilanzierung	баланс рідини
+Bewusstsein	orientiert	орієнтується
+Bewusstsein	desorientiert / nicht orientiert	дезорієнтований / не орієнтується
+Bewusstsein	zeitlich und örtlich orientiert	орієнтується в часі та просторі
+Bewusstsein	wach	при свідомості / бадьорий
+Bewusstsein	schläfrig / benommen	сонливий / оглушений
+Bewusstsein	bewusstlos	непритомний
+Bewusstsein	Demenz	деменція
+Bewusstsein	verwirrt	сплутана свідомість / розгублений
+Bewusstsein	unruhig	неспокійний
+Bewusstsein	Weglauftendenz	схильність до втечі
+Mobilität	Mobilisation / mobilisieren	мобілізація / активізувати
+Mobilität	Rollator	ходунки на колесах (ролатор)	NICHT „ролер“
+Mobilität	Gehstock	ціпок / палиця
+Mobilität	Rollstuhl	інвалідний візок
+Mobilität	Toilettenstuhl	крісло-туалет
+Mobilität	Lifter / Patientenlifter	підйомник для пацієнтів
+Mobilität	Transfer (Bett–Rollstuhl)	переміщення (з ліжка у візок)
+Mobilität	lagern / umlagern	змінювати положення (тіла)	NICHT „зберігати“/„заповнювати“
+Mobilität	Lagerung	положення тіла / позиціонування
+Mobilität	30-Grad-Seitenlage	бокове положення під кутом 30 градусів
+Mobilität	Oberkörperhochlagerung	підняте положення верхньої частини тіла
+Mobilität	Bettgitter	бортики ліжка	NICHT „решітка“
+Mobilität	Pflegebett	функціональне ліжко
+Mobilität	Sturz / stürzen	падіння / впасти
+Mobilität	sturzgefährdet / Sturzrisiko	ризик падіння
+Mobilität	bettlägerig	лежачий
+Mobilität	Kontraktur	контрактура
+Mobilität	Bewegungsübungen	вправи на рухливість
+Prophylaxen	Prophylaxe	профілактика
+Prophylaxen	Dekubitus	пролежень
+Prophylaxen	Dekubitusprophylaxe	профілактика пролежнів
+Prophylaxen	Druckstelle	місце тиску / почервоніння від тиску
+Prophylaxen	Wechseldruckmatratze	протипролежневий матрац
+Prophylaxen	Thromboseprophylaxe	профілактика тромбозу
+Prophylaxen	Kompressionsstrümpfe	компресійні панчохи
+Prophylaxen	Pneumonieprophylaxe	профілактика пневмонії
+Prophylaxen	Sturzprophylaxe	профілактика падінь
+Prophylaxen	Kontrakturenprophylaxe	профілактика контрактур
+Prophylaxen	Aspirationsprophylaxe	профілактика аспірації
+Prophylaxen	Intertrigoprophylaxe	профілактика попрілостей
+Prophylaxen	Soor- und Parotitisprophylaxe	профілактика молочниці та паротиту
+Prophylaxen	Obstipationsprophylaxe	профілактика закрепів
+Körperpflege	Körperpflege	гігієна тіла / особиста гігієна
+Körperpflege	Grundpflege	базовий догляд
+Körperpflege	Ganzwaschung	повне миття тіла
+Körperpflege	Teilwäsche	часткове миття
+Körperpflege	Oberkörper / Unterkörper	верхня / нижня частина тіла
+Körperpflege	Intimpflege	інтимна гігієна	NICHT „захист від інтимних стосунків“
+Körperpflege	Mundpflege	догляд за ротовою порожниною
+Körperpflege	Zahnprothese / Gebiss	зубний протез
+Körperpflege	Haarwäsche	миття голови
+Körperpflege	Rasur	гоління
+Körperpflege	Nagelpflege	догляд за нігтями
+Körperpflege	Hautpflege	догляд за шкірою
+Körperpflege	eincremen	намастити кремом
+Körperpflege	an- und auskleiden	одягнути й роздягнути
+Körperpflege	Waschschüssel	таз для миття
+Körperpflege	Steißbein	куприк
+Körperpflege	Ferse	п'ята
+Körperpflege	gerötet	почервонілий
+Ausscheidung	Ausscheidung	виділення
+Ausscheidung	Inkontinenz	нетримання
+Ausscheidung	Harninkontinenz	нетримання сечі
+Ausscheidung	Stuhlinkontinenz	нетримання калу
+Ausscheidung	kontinent	утримує сечу (і кал)
+Ausscheidung	Inkontinenzvorlage / Vorlage	урологічна прокладка	NICHT „шаблон“
+Ausscheidung	Inkontinenzhose / Windelhose	підгузки для дорослих
+Ausscheidung	Bettschutzeinlage	одноразова пелюшка
+Ausscheidung	Steckbecken	судно
+Ausscheidung	Urinflasche	сечоприймач
+Ausscheidung	Blasenkatheter / Dauerkatheter	сечовий катетер
+Ausscheidung	suprapubischer Katheter	надлобковий катетер
+Ausscheidung	Urinbeutel	сечоприймальний мішок
+Ausscheidung	Stuhlgang	випорожнення / стілець
+Ausscheidung	Verstopfung / Obstipation	закреп
+Ausscheidung	Durchfall	діарея / пронос
+Ausscheidung	Abführmittel	проносний засіб
+Ausscheidung	Stoma / Ileostoma / Kolostoma	стома / ілеостома / колостома
+Ausscheidung	Erbrechen	блювання
+Ernährung	Ernährung	харчування
+Ernährung	Kostform	тип дієти
+Ernährung	Schonkost	щадна дієта
+Ernährung	Diabeteskost	дієта для діабетиків
+Ernährung	pürierte Kost	протерта їжа / пюре
+Ernährung	Schluckstörung / Schluckbeschwerden	порушення ковтання
+Ernährung	andicken / angedickt	загущувати / загущений	NICHT „варити“
+Ernährung	Andickungsmittel	загусник
+Ernährung	Sondenkost	ентеральне харчування (через зонд)	NICHT „зодіакальна“
+Ernährung	Magensonde	шлунковий зонд
+Ernährung	PEG-Sonde	ПЕГ-зонд (гастростома)
+Ernährung	Infusion	інфузія / крапельниця
+Ernährung	nüchtern	натщесерце	NICHT „тверезий“
+Ernährung	Flüssigkeitsmangel / Exsikkose	зневоднення
+Ernährung	Mangelernährung	недостатнє харчування
+Ernährung	Essen anreichen	годувати / подавати їжу
+Medikamente	Medikamente	ліки / медикаменти
+Medikamente	Medikamentenplan	схема прийому ліків
+Medikamente	Medikamente stellen	розкладати ліки (по дозах)
+Medikamente	Medikamente verabreichen	давати ліки
+Medikamente	Bedarfsmedikation	ліки за потреби
+Medikamente	Tablette	таблетка
+Medikamente	Tropfen	краплі
+Medikamente	Salbe	мазь
+Medikamente	Pflaster / Schmerzpflaster	пластир / знеболювальний пластир
+Medikamente	Spritze / spritzen	шприц, ін'єкція / зробити укол
+Medikamente	subkutan	підшкірно
+Medikamente	intramuskulär	внутрішньом'язово
+Medikamente	intravenös	внутрішньовенно
+Medikamente	Insulin	інсулін
+Medikamente	Blutverdünner / Antikoagulans	препарат для розрідження крові / антикоагулянт
+Medikamente	Schmerzmittel	знеболювальне
+Medikamente	Antibiotikum	антибіотик
+Medikamente	Allergie	алергія
+Medikamente	Nebenwirkung	побічна дія
+Medikamente	Betäubungsmittel (BtM)	наркотичні засоби (облікові)
+Medikamente	Verordnung / ärztliche Anordnung	призначення лікаря
+Wunden	Wunde	рана
+Wunden	Verband / Verbandswechsel	пов'язка / зміна пов'язки
+Wunden	Wundversorgung	обробка рани
+Wunden	Wunddokumentation	документація рани
+Wunden	durchgeblutet	просочена кров'ю
+Wunden	nässen	мокнути
+Wunden	Hämatom / Bluterguss	гематома / синець
+Wunden	Hautriss	розрив шкіри
+Wunden	Infektion / entzündet	інфекція / запалений
+Wunden	Schwellung / Ödem	набряк
+Hygiene	Händedesinfektion	дезінфекція рук
+Hygiene	Desinfektionsmittel	дезінфекційний засіб
+Hygiene	Einmalhandschuhe	одноразові рукавички
+Hygiene	Schutzkittel	захисний халат
+Hygiene	Mund-Nasen-Schutz	медична маска
+Hygiene	Isolation / isolieren	ізоляція / ізолювати
+Hygiene	MRSA	MRSA (метицилінрезистентний золотистий стафілокок)
+Hygiene	Norovirus	норовірус
+Atmung	Atemnot	задишка
+Atmung	Husten	кашель
+Atmung	absaugen	відсмоктувати (секрет)
+Atmung	Sauerstoff geben	давати кисень
+Atmung	Sauerstoffbrille	носова канюля для кисню
+Atmung	Inhalation	інгаляція
+Atmung	Tracheostoma	трахеостома
+Schmerz	Schmerzen	біль
+Schmerz	Schmerzskala	шкала болю
+Schmerz	stechend / dumpf / brennend	колючий / тупий / пекучий
+Schmerz	Schmerzen beim Bewegen	біль під час руху
+Notfall	Notfall	невідкладний стан
+Notfall	Notruf 112	виклик швидкої допомоги 112
+Notfall	Herzdruckmassage	непрямий масаж серця
+Notfall	Reanimation	реанімація
+Notfall	stabile Seitenlage	стабільне бокове положення
+Notfall	Schlaganfall	інсульт
+Notfall	Herzinfarkt	інфаркт
+Notfall	Krampfanfall	судомний напад
+Notfall	Bewusstlosigkeit	втрата свідомості
+Notfall	Patientenverfügung	розпорядження пацієнта (медична воля)
+Notfall	Palliativ / Sterbebegleitung	паліативна допомога / супровід помираючих
+Erkrankungen	Bluthochdruck	гіпертонія / високий тиск
+Erkrankungen	Diabetes mellitus	цукровий діабет
+Erkrankungen	Herzinsuffizienz	серцева недостатність
+Erkrankungen	COPD	ХОЗЛ (хронічне обструктивне захворювання легень)
+Erkrankungen	Parkinson	хвороба Паркінсона
+Erkrankungen	Harnwegsinfekt	інфекція сечових шляхів
+Erkrankungen	Lungenentzündung	пневмонія
+Erkrankungen	Oberschenkelhalsbruch	перелом шийки стегна
+Erkrankungen	Depression	депресія
+Assessment	Barthel-Index	індекс Бартел
+Assessment	Braden-Skala	шкала Брейден
+Assessment	Sturzrisikoeinschätzung	оцінка ризику падіння
+Assessment	Strukturierte Informationssammlung (SIS)	структурований збір інформації (SIS)
+Assessment	Selbstständigkeit	самостійність
+Assessment	braucht Unterstützung / Hilfe	потребує підтримки / допомоги
+Assessment	vollständige Übernahme	повний догляд (усе виконує персонал)
+Assessment	teilweise Übernahme	частковий догляд
+Assessment	Anleitung / Beaufsichtigung	інструктаж / нагляд

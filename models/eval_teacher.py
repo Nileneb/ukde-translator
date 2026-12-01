@@ -3,15 +3,7 @@ import argparse
 import time
 from pathlib import Path
 
-import ctypes
-import glob
-import sys
-
-# WHY: the ctranslate2 wheel needs the CUDA 12 runtime/cuBLAS while torch here ships CUDA 13; preload the cu12 copies.
-for lib in ("cuda_runtime/lib/libcudart.so.12", "cublas/lib/libcublasLt.so.12", "cublas/lib/libcublas.so.12"):
-    for path in glob.glob(f"{sys.prefix}/lib/python*/site-packages/nvidia/{lib}"):
-        ctypes.CDLL(path, mode=ctypes.RTLD_GLOBAL)
-
+import cuda12  # noqa: F401  (must precede ctranslate2)
 import ctranslate2
 import sacrebleu
 import sentencepiece as spm

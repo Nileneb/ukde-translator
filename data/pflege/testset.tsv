@@ -1,0 +1,62 @@
+# Pflege-Testset DE↔UK. Ukrainische Referenzen: ENTWURF, von einer muttersprachlichen Pflegekraft zu prüfen.
+# Spalten: Bereich<TAB>Deutsch<TAB>Українська
+Übergabe	Herr Müller in Zimmer 12 hat heute Nacht schlecht geschlafen.	Пан Мюллер у палаті 12 сьогодні вночі погано спав.
+Übergabe	Frau Schmidt war in der Nacht unruhig und hat mehrmals geklingelt.	Пані Шмідт уночі була неспокійна і кілька разів дзвонила.
+Übergabe	Die Bewohnerin ist zeitlich und örtlich nicht orientiert.	Мешканка не орієнтується в часі та просторі.
+Übergabe	Bitte achten Sie heute besonders auf die Trinkmenge.	Будь ласка, сьогодні особливо стежте за кількістю випитої рідини.
+Übergabe	Er hat das Frühstück nur zur Hälfte gegessen.	Він з'їв лише половину сніданку.
+Übergabe	Der Arzt kommt heute um 14 Uhr zur Visite.	Лікар прийде сьогодні о 14 годині на обхід.
+Vitalzeichen	Der Blutdruck liegt bei 160 zu 95.	Артеріальний тиск становить 160 на 95.
+Vitalzeichen	Bitte messen Sie zweimal täglich den Blutzucker.	Будь ласка, вимірюйте рівень цукру в крові двічі на день.
+Vitalzeichen	Die Patientin hat 38,5 Grad Fieber.	У пацієнтки температура 38,5 градуса.
+Vitalzeichen	Der Puls ist unregelmäßig und schwach.	Пульс нерегулярний і слабкий.
+Vitalzeichen	Die Sauerstoffsättigung ist auf 88 Prozent gefallen.	Сатурація кисню впала до 88 відсотків.
+Vitalzeichen	Bitte dokumentieren Sie alle Werte im Pflegebericht.	Будь ласка, записуйте всі показники у звіт догляду.
+Mobilität	Der Bewohner darf nur mit Rollator gehen.	Мешканцю можна ходити лише з ходунками.
+Mobilität	Sie ist heute Morgen im Bad gestürzt.	Сьогодні вранці вона впала у ванній.
+Mobilität	Bitte lagern Sie ihn alle zwei Stunden um.	Будь ласка, змінюйте його положення кожні дві години.
+Mobilität	Wir müssen das Bettgitter hochziehen, er ist sturzgefährdet.	Треба підняти бортики ліжка, у нього ризик падіння.
+Mobilität	Können Sie mir helfen, ihn in den Rollstuhl zu setzen?	Чи можете ви допомогти мені посадити його в інвалідний візок?
+Mobilität	Die Patientin soll heute zum ersten Mal aufstehen.	Пацієнтка сьогодні має вперше встати.
+Körperpflege	Er braucht Unterstützung bei der Körperpflege.	Йому потрібна допомога з гігієною тіла.
+Körperpflege	Die Intimpflege übernimmt sie selbst.	Інтимну гігієну вона виконує сама.
+Körperpflege	Bitte putzen Sie ihm nach dem Essen die Zähne.	Будь ласка, почистіть йому зуби після їжі.
+Körperpflege	Die Haut am Steißbein ist gerötet.	Шкіра на куприку почервоніла.
+Körperpflege	Wir wechseln jetzt die Inkontinenzvorlage.	Зараз ми замінимо урологічну прокладку.
+Körperpflege	Sie möchte heute lieber duschen statt baden.	Сьогодні вона хоче краще прийняти душ, а не ванну.
+Ernährung	Der Patient darf nichts essen, er ist nüchtern für die Untersuchung.	Пацієнтові не можна їсти, він має бути натщесерце перед обстеженням.
+Ernährung	Sie hat Schluckbeschwerden, bitte nur pürierte Kost.	У неї порушення ковтання, будь ласка, лише протерта їжа.
+Ernährung	Die Getränke müssen angedickt werden.	Напої потрібно загущувати.
+Ernährung	Er ist Diabetiker und bekommt Diabeteskost.	Він діабетик і отримує дієту для діабетиків.
+Ernährung	Die Sondenkost läuft über die PEG.	Ентеральне харчування подається через ПЕГ.
+Medikamente	Die Tabletten werden morgens vor dem Frühstück gegeben.	Таблетки дають уранці перед сніданком.
+Medikamente	Er hat eine Allergie gegen Penicillin.	У нього алергія на пеніцилін.
+Medikamente	Bitte geben Sie bei Bedarf eine Schmerztablette.	Будь ласка, за потреби дайте знеболювальну таблетку.
+Medikamente	Das Insulin wird subkutan in den Bauch gespritzt.	Інсулін вводять підшкірно в живіт.
+Medikamente	Das Schmerzpflaster muss alle drei Tage gewechselt werden.	Знеболювальний пластир треба міняти кожні три дні.
+Medikamente	Haben Sie heute schon Ihre Medikamente genommen?	Ви вже прийняли сьогодні свої ліки?
+Wunden	Der Verband an der Hüfte ist durchgeblutet.	Пов'язка на стегні просочилася кров'ю.
+Wunden	Wir haben einen Dekubitus Grad zwei an der Ferse festgestellt.	Ми виявили пролежень другого ступеня на п'яті.
+Wunden	Die Wunde wird täglich gereinigt und neu verbunden.	Рану щодня очищують і заново перев'язують.
+Wunden	Die Wunde riecht unangenehm und nässt stark.	Рана неприємно пахне і сильно мокне.
+Wunden	Bitte tragen Sie Handschuhe beim Verbandswechsel.	Будь ласка, надягайте рукавички під час зміни пов'язки.
+Ausscheidung	Er hatte seit drei Tagen keinen Stuhlgang.	У нього три дні не було випорожнень.
+Ausscheidung	Der Blasenkatheter muss gewechselt werden.	Сечовий катетер потрібно замінити.
+Ausscheidung	Bitte messen Sie die Urinmenge über 24 Stunden.	Будь ласка, виміряйте кількість сечі за 24 години.
+Ausscheidung	Sie hat Durchfall und muss isoliert werden.	У неї діарея, і її треба ізолювати.
+Schmerz	Wo genau tut es Ihnen weh?	Де саме у вас болить?
+Schmerz	Auf einer Skala von null bis zehn, wie stark sind die Schmerzen?	За шкалою від нуля до десяти, наскільки сильний біль?
+Schmerz	Die Schmerzen werden beim Bewegen stärker.	Біль посилюється під час руху.
+Patientengespräch	Guten Morgen, ich bin Ihre Pflegekraft für heute.	Доброго ранку, я ваша медсестра на сьогодні.
+Patientengespräch	Haben Sie gut geschlafen?	Ви добре спали?
+Patientengespräch	Bitte klingeln Sie, wenn Sie Hilfe brauchen.	Будь ласка, дзвоніть, якщо вам потрібна допомога.
+Patientengespräch	Ich messe jetzt Ihren Blutdruck.	Зараз я виміряю ваш тиск.
+Patientengespräch	Möchten Sie etwas trinken?	Ви хочете щось випити?
+Angehörige	Ihre Mutter hatte heute einen guten Tag.	У вашої мами сьогодні був гарний день.
+Angehörige	Die Besuchszeiten sind von 10 bis 18 Uhr.	Години відвідування з 10 до 18.
+Angehörige	Bitte bringen Sie bequeme Kleidung und Hausschuhe mit.	Будь ласка, принесіть зручний одяг і капці.
+Notfall	Der Bewohner reagiert nicht mehr, rufen Sie sofort den Notarzt!	Мешканець не реагує, негайно викличте швидку допомогу!
+Notfall	Sie hat starke Atemnot und Schmerzen in der Brust.	У неї сильна задишка і біль у грудях.
+Notfall	Ich beginne mit der Herzdruckmassage.	Я починаю непрямий масаж серця.
+Dienst	Ich habe morgen Frühdienst und am Wochenende frei.	Завтра в мене рання зміна, а на вихідних вихідний.
+Dienst	Kann ich am Freitag mit dir den Dienst tauschen?	Можна мені в п'ятницю помінятися з тобою змінами?

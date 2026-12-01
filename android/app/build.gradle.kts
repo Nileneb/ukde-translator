@@ -18,7 +18,8 @@ android {
         versionName = "0.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // Where scripts/make_manifest.py output + device-models/ are hosted; override with -PmodelsUrl=...
-        buildConfigField("String", "MODELS_URL", "\"${findProperty("modelsUrl") ?: ""}\"")
+        buildConfigField("String", "MODELS_URL",
+            "\"${findProperty("modelsUrl") ?: "https://huggingface.co/NilEneb/ukde-translator-models/resolve/main"}\"")
         // Phones are arm64; `-Pabis=arm64-v8a,x86_64` adds an emulator build for testing.
         ndk { abiFilters += (findProperty("abis") as String? ?: "arm64-v8a").split(",") }
         externalNativeBuild {
@@ -29,10 +30,23 @@ android {
         }
     }
 
+    // Release key lives outside the repo (~/.gradle/gradle.properties: UKDE_STORE_FILE, ..._PASSWORD, ...).
+    val releaseStore = findProperty("UKDE_STORE_FILE") as String?
+    signingConfigs {
+        if (releaseStore != null) {
+            create("release") {
+                storeFile = file(releaseStore)
+                storePassword = findProperty("UKDE_STORE_PASSWORD") as String
+                keyAlias = findProperty("UKDE_KEY_ALIAS") as String
+                keyPassword = findProperty("UKDE_KEY_PASSWORD") as String
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("release")
         }
     }
 
