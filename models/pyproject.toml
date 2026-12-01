@@ -1,0 +1,18 @@
+[project]
+name = "translator-models"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "ctranslate2>=4.5",
+  "transformers>=4.44,<5",
+  "sentencepiece",
+  "sacremoses",
+  "torch",
+  "sacrebleu",
+  "datasets",
+  "huggingface_hub",
+  "pandas>=3.0.6",
+  "soundfile>=0.14.0",
+  "pyarrow>=26.0.1",
+]
+

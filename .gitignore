@@ -1,0 +1,15 @@
+models/.venv/
+models/out/
+models/cache/
+*.bin
+*.gguf
+*.onnx
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+.idea/
+device-models/
+android/app/libs/*.aar
+android/app/.cxx/
+android/.kotlin/
