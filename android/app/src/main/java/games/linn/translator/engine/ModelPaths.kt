@@ -17,7 +17,7 @@ class ModelPaths(context: Context) {
 
     fun missing(): List<String> = buildList {
         for (d in listOf(Direction.UK_DE, Direction.DE_UK)) {
-            if (!File(mt(d), "model.bin").exists()) add("mt/${d.key}")
+            if (!File(mt(d), "model.bin").exists() || !File(mt(d), "manifest.json").exists()) add("mt/${d.key}")
         }
         if (!File(asr, "encoder.int8.onnx").exists()) add("asr")
         if (!vad.exists()) add("vad/${vad.name}")

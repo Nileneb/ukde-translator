@@ -10,7 +10,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent / "device-models"
 files = []
 for p in sorted(root.rglob("*")):
-    if p.is_file() and p.name != "manifest.json":
+    if p.is_file() and p != root / "manifest.json":
         h = hashlib.sha256()
         with p.open("rb") as f:
             for chunk in iter(lambda: f.read(1 << 20), b""):
