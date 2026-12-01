@@ -12,7 +12,8 @@ set(WITH_RUY ON CACHE BOOL "" FORCE)
 set(OPENMP_RUNTIME NONE CACHE STRING "" FORCE)
 set(BUILD_CLI OFF CACHE BOOL "" FORCE)
 set(BUILD_TESTS OFF CACHE BOOL "" FORCE)
-set(ENABLE_CPU_DISPATCH OFF CACHE BOOL "" FORCE)
+# WHY: without dispatch CT2 compiles its elementwise kernels without USE_NEON -> scalar code, ~10x slower on ARM.
+set(ENABLE_CPU_DISPATCH ON CACHE BOOL "" FORCE)
 # WHY: bionic lacks pthread_setaffinity_np; apply our Android fixes to the pinned submodule (idempotent).
 set(CT2_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party/CTranslate2)
 foreach(patch ${CMAKE_CURRENT_SOURCE_DIR}/patches/ctranslate2-android.patch)

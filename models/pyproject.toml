@@ -14,5 +14,6 @@ dependencies = [
   "pandas>=3.0.6",
   "soundfile>=0.14.0",
   "pyarrow>=26.0.1",
+  "sherpa-onnx>=2.0.3",
 ]
 

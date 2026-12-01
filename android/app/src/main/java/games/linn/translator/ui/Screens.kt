@@ -46,7 +46,7 @@ import games.linn.translator.engine.Direction
 import games.linn.translator.engine.Lang
 
 @Composable
-fun StatusBanner(state: UiState, onRetry: () -> Unit) {
+fun StatusBanner(state: UiState, onRetry: () -> Unit, onDownload: () -> Unit) {
     when (val s = state.status) {
         ModelStatus.Loading -> Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp)
@@ -55,11 +55,24 @@ fun StatusBanner(state: UiState, onRetry: () -> Unit) {
         }
         is ModelStatus.Missing -> Card(Modifier.fillMaxWidth().padding(12.dp)) {
             Column(Modifier.padding(12.dp)) {
-                Text("Modelle fehlen", fontWeight = FontWeight.Bold)
-                Text("Kopieren nach:\n${s.path}", style = MaterialTheme.typography.bodySmall)
-                Text(s.items.joinToString(), style = MaterialTheme.typography.bodySmall)
+                Text("Sprachmodelle fehlen · Мовні моделі відсутні", fontWeight = FontWeight.Bold)
+                if (s.canDownload) {
+                    Text("Einmaliger Download, danach komplett offline. WLAN empfohlen.\n" +
+                        "Одноразове завантаження, далі повністю офлайн. Рекомендовано Wi‑Fi.",
+                        style = MaterialTheme.typography.bodySmall)
+                    Button(onClick = onDownload) { Text("Herunterladen · Завантажити") }
+                } else {
+                    Text("Kopieren nach:\n${s.path}", style = MaterialTheme.typography.bodySmall)
+                    Text(s.items.joinToString(), style = MaterialTheme.typography.bodySmall)
+                }
                 TextButton(onClick = onRetry) { Text("Erneut prüfen") }
             }
+        }
+        is ModelStatus.Downloading -> Column(Modifier.fillMaxWidth().padding(12.dp)) {
+            val pct = if (s.total > 0) s.done.toFloat() / s.total else 0f
+            Text("Download ${"%.0f".format(pct * 100)} % · ${s.done / 1_000_000} / ${s.total / 1_000_000} MB")
+            LinearProgressIndicator(progress = { pct }, modifier = Modifier.fillMaxWidth())
+            Text(s.file, style = MaterialTheme.typography.labelSmall)
         }
         is ModelStatus.Failed -> Card(Modifier.fillMaxWidth().padding(12.dp)) {
             Column(Modifier.padding(12.dp)) {

@@ -7,7 +7,9 @@ import android.util.Log
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import games.linn.translator.engine.Direction
+import games.linn.translator.BuildConfig
 import games.linn.translator.engine.Lang
+import games.linn.translator.engine.ModelDownloader
 import games.linn.translator.engine.ModelPaths
 import games.linn.translator.engine.OcrEngine
 import games.linn.translator.engine.TranslatorEngine
@@ -32,7 +34,8 @@ import java.util.concurrent.Executors
 
 sealed interface ModelStatus {
     data object Loading : ModelStatus
-    data class Missing(val items: List<String>, val path: String) : ModelStatus
+    data class Missing(val items: List<String>, val path: String, val canDownload: Boolean) : ModelStatus
+    data class Downloading(val done: Long, val total: Long, val file: String) : ModelStatus
     data object Ready : ModelStatus
     data class Failed(val message: String) : ModelStatus
 }
@@ -82,7 +85,7 @@ class TranslatorViewModel(app: Application) : AndroidViewModel(app) {
     fun loadModels() {
         val missing = paths.missing()
         if (missing.isNotEmpty()) {
-            _state.update { it.copy(status = ModelStatus.Missing(missing, paths.root.absolutePath)) }
+            _state.update { it.copy(status = ModelStatus.Missing(missing, paths.root.absolutePath, BuildConfig.MODELS_URL.isNotEmpty())) }
             return
         }
         _state.update { it.copy(status = ModelStatus.Loading) }
@@ -104,6 +107,23 @@ class TranslatorViewModel(app: Application) : AndroidViewModel(app) {
             } catch (e: Exception) {
                 Log.e(TAG, "model load failed", e)
                 _state.update { it.copy(status = ModelStatus.Failed(e.message ?: e.toString())) }
+            }
+        }
+    }
+
+    fun downloadModels() {
+        if (BuildConfig.MODELS_URL.isEmpty()) return
+        viewModelScope.launch {
+            try {
+                withContext(Dispatchers.IO) {
+                    ModelDownloader(BuildConfig.MODELS_URL, paths).download { p ->
+                        _state.update { it.copy(status = ModelStatus.Downloading(p.doneBytes, p.totalBytes, p.file)) }
+                    }
+                }
+                loadModels()
+            } catch (e: Exception) {
+                Log.e(TAG, "download failed", e)
+                _state.update { it.copy(status = ModelStatus.Failed("Download: ${e.message}")) }
             }
         }
     }

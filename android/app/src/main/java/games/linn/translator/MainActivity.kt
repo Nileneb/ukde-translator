@@ -94,7 +94,7 @@ private fun App(vm: TranslatorViewModel) {
             Tab(tab == 1, { open(1, Manifest.permission.RECORD_AUDIO) }, text = { Text("Gespräch · Розмова") })
             Tab(tab == 2, { open(2, Manifest.permission.CAMERA) }, text = { Text("Kamera") })
         }
-        StatusBanner(state, vm::loadModels)
+        StatusBanner(state, vm::loadModels, vm::downloadModels)
         ErrorLine(state.error, vm::dismissError)
         when (tab) {
             0 -> TextScreen(state, vm, onCamera = { open(2, Manifest.permission.CAMERA) })

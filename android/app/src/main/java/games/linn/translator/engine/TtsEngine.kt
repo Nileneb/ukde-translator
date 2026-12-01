@@ -98,7 +98,7 @@ class TtsEngine(private val context: Context, private val paths: ModelPaths) : A
 
     /** Piper "text" voices (e.g. uk_UA ukrainian_tts) are trained on lowercase NFD characters, one array per sentence. */
     private fun textPhonemes(text: String): Array<IntArray> =
-        SentenceSplitter.split(text).map { it.text }.filter { it.isNotBlank() }
+        SentenceSplitter.split(UkrainianNumbers.verbalize(text)).map { it.text }.filter { it.isNotBlank() }
             .map { Normalizer.normalize(it.lowercase(), Normalizer.Form.NFD).codePoints().toArray() }
             .toTypedArray()
 

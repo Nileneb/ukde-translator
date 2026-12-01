@@ -17,6 +17,8 @@ android {
         versionCode = 1
         versionName = "0.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        // Where scripts/make_manifest.py output + device-models/ are hosted; override with -PmodelsUrl=...
+        buildConfigField("String", "MODELS_URL", "\"${findProperty("modelsUrl") ?: ""}\"")
         // Phones are arm64; `-Pabis=arm64-v8a,x86_64` adds an emulator build for testing.
         ndk { abiFilters += (findProperty("abis") as String? ?: "arm64-v8a").split(",") }
         externalNativeBuild {
@@ -41,7 +43,10 @@ android {
         }
     }
 
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -67,6 +72,7 @@ dependencies {
     implementation(files("libs/sherpa-onnx.aar"))
     implementation("com.github.csukuangfj.piper-phonemize:piper-phonemize:v1.6.1")
 
+    testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test:runner:1.7.0")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
 }
