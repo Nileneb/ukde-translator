@@ -14,3 +14,4 @@ android/app/libs/*.aar
 android/app/.cxx/
 android/.kotlin/
 device-bench/
+__pycache__/
