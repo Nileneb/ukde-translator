@@ -21,6 +21,8 @@ LATIN = re.compile(r"[A-Za-zÄÖÜäöüß]")
 CYRILLIC = re.compile(r"[А-Яа-яІіЇїЄєҐґ]")
 RUSSIAN_ONLY = re.compile(r"[ЫыЭэЪъЁё]")
 WORD = re.compile(r"[A-Za-zÄÖÜäöüß]{5,}")
+# WHY: a few hundred OPUS lines carry NUL/control bytes; GNU sort keeps them, comm truncates at NUL -> "not sorted".
+CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 URLISH = re.compile(r"https?://|www\.|@\w+\.\w|\{|\}|<[a-z/]")
 
 
@@ -29,7 +31,7 @@ def ok_pair(de: str, uk: str) -> bool:
         return False
     if not 0.5 <= len(uk) / len(de) <= 2.0:
         return False
-    if URLISH.search(de) or URLISH.search(uk) or RUSSIAN_ONLY.search(uk):
+    if CONTROL.search(de) or CONTROL.search(uk) or URLISH.search(de) or URLISH.search(uk) or RUSSIAN_ONLY.search(uk):
         return False
     lat, cyr_de = len(LATIN.findall(de)), len(CYRILLIC.findall(de))
     cyr, lat_uk = len(CYRILLIC.findall(uk)), len(LATIN.findall(uk))

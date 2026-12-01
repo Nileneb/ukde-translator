@@ -52,28 +52,45 @@ def build_vocab(args):
 
 
 def encode(args):
+    """Teacher shards (+ upsampled domain pairs) -> flat uint16 token arrays. Streams into typed arrays (~2 B/token)
+    instead of Python lists, which needed >10 GB for 10M pairs."""
+    from array import array
+
     import sentencepiece as spm
     sp = spm.SentencePieceProcessor(model_file=str(VOCAB / "joint.model"))
-    shard_dir = DISTILL / "teacher" / args.direction
     out_dir = DISTILL / "encoded" / args.direction
     out_dir.mkdir(parents=True, exist_ok=True)
-    src_ids, tgt_ids = [], []
-    for hyp in sorted(shard_dir.glob("*.hyp")):
+    tokens = {"src": array("H"), "tgt": array("H")}
+    lengths = {"src": array("I"), "tgt": array("I")}
+
+    def add(batch_src: list[str], batch_tgt: list[str]):
+        for name, texts in (("src", batch_src), ("tgt", batch_tgt)):
+            for ids in sp.encode(texts, num_threads=16):
+                ids = ids[:200] + [EOS]
+                tokens[name].extend(ids)
+                lengths[name].append(len(ids))
+
+    for hyp in sorted((DISTILL / "teacher" / args.direction).glob("*.hyp")):
         src = hyp.with_suffix(".src").read_text(encoding="utf-8").splitlines()
         tgt = hyp.read_text(encoding="utf-8").splitlines()
         assert len(src) == len(tgt), hyp
-        for s, t in zip(src, tgt):
-            if not t.strip():
-                continue
-            src_ids.append(sp.encode(s)[:200] + [EOS])
-            tgt_ids.append(sp.encode(t)[:200] + [EOS])
-        print(hyp.name, len(src_ids), flush=True)
-    for name, seqs in (("src", src_ids), ("tgt", tgt_ids)):
-        lengths = np.array([len(s) for s in seqs], dtype=np.int32)
-        flat = np.fromiter((i for s in seqs for i in s), dtype=np.uint16, count=int(lengths.sum()))
-        np.save(out_dir / f"{name}.tokens.npy", flat)
-        np.save(out_dir / f"{name}.offsets.npy", np.concatenate([[0], np.cumsum(lengths)]).astype(np.int64))
-    print(f"{len(src_ids):,} pairs -> {out_dir}")
+        keep = [i for i, t in enumerate(tgt) if t.strip()]
+        add([src[i] for i in keep], [tgt[i] for i in keep])
+        print(hyp.name, len(lengths["src"]), flush=True)
+    # Care-domain pairs (LLM + glossary, see llm_domain.py) are few but decisive: repeat them so they carry weight.
+    for tsv in args.extra:
+        rows = [l.split("\t") for l in Path(tsv).read_text(encoding="utf-8").splitlines() if l.count("\t") == 1]
+        cols = list(zip(*rows)) if rows else [[], []]
+        de, uk = list(cols[0]), list(cols[1])
+        for _ in range(args.extra_repeat):
+            add(*((de, uk) if args.direction == "de-uk" else (uk, de)))
+        print(f"+ {len(rows):,} domain pairs x{args.extra_repeat} from {tsv}", flush=True)
+    for name in ("src", "tgt"):
+        np.save(out_dir / f"{name}.tokens.npy", np.frombuffer(tokens[name], dtype=np.uint16))
+        offsets = np.zeros(len(lengths[name]) + 1, dtype=np.int64)
+        np.cumsum(np.frombuffer(lengths[name], dtype=np.uint32), out=offsets[1:])
+        np.save(out_dir / f"{name}.offsets.npy", offsets)
+    print(f"{len(lengths['src']):,} pairs -> {out_dir}")
 
 
 class TokenBatches:
@@ -268,6 +285,8 @@ def main():
     ap.add_argument("--steps", type=int, default=200_000)
     ap.add_argument("--eval-every", type=int, default=5_000)
     ap.add_argument("--seed", type=int, default=1)
+    ap.add_argument("--extra", nargs="*", default=[], help="German<TAB>Ukrainian domain pairs to mix in (encode)")
+    ap.add_argument("--extra-repeat", type=int, default=8)
     args = ap.parse_args()
     {"vocab": build_vocab, "encode": encode, "train": train, "export": export}[args.cmd](args)
 
