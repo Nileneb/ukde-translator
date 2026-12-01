@@ -4,10 +4,61 @@
 
 **UK:** Безкоштовний застосунок для українських медсестер і доглядальниць у Німеччині. Перекладає текст, мовлення та фото (листи, вивіски, бланки) між українською та німецькою і озвучує переклад. Усе працює **на телефоні без інтернету**: розмови з пацієнтами та колегами ніколи не залишають пристрій.
 
+- [App installieren / Як встановити](#app-installieren--як-встановити)
 - [Wegweiser: Als Pflegekraft in Deutschland arbeiten](#wegweiser-als-pflegekraft-in-deutschland-arbeiten)
 - [Довідник: робота медсестрою в Німеччині](#довідник-робота-медсестрою-в-німеччині)
 - [Mitmachen: Übersetzungen prüfen / Допоможіть перевірити переклад](#mitmachen-übersetzungen-prüfen--допоможіть-перевірити-переклад)
 - [Technik](#technik) · [Lizenzen](#lizenzen)
+
+---
+
+## App installieren / Як встановити
+
+**Voraussetzungen:** Android 8 oder neuer, ca. 2 GB freier Speicher. Beim ersten Start lädt die App einmalig die Sprachmodelle (ca. 1,3 GB, am besten im WLAN), danach läuft alles offline.
+
+### Weg 1, empfohlen: Google Play (Beta-Test)
+
+Die App kommt in den Google Play Store, damit du sie aus einer vertrauenswürdigen Quelle bekommst und Updates automatisch erhältst. Dafür suchen wir gerade Tester:innen ([siehe unten](#mitmachen-übersetzungen-prüfen--допоможіть-перевірити-переклад)). Schreib eine E-Mail mit der Adresse deines Google-Kontos an **bene@linn.games**, dann bekommst du einen Einladungslink und installierst die App ganz normal über Google Play.
+
+### Weg 2: APK direkt von GitHub, nur wenn du weißt, was du tust
+
+> [!CAUTION]
+> Android blockiert Apps außerhalb des Play Stores **aus gutem Grund**. Die Erlaubnis **„Unbekannte Apps installieren“** schaltet einen wichtigen Schutz ab. Betrüger:innen verschicken gezielt APK-Dateien über WhatsApp, Telegram oder SMS, die dann Bankdaten oder Chats stehlen.
+>
+> - Lade die APK **nur** von der offiziellen Seite [github.com/Nileneb/ukde-translator/releases](https://github.com/Nileneb/ukde-translator/releases), **nie** aus einem Messenger und nie, wenn dir jemand eine Datei schickt, auch nicht „von uns“.
+> - Erlaube die Installation **nur für die eine App**, mit der du die Datei öffnest (z. B. Chrome), und **schalte die Erlaubnis danach wieder aus**.
+> - Wenn du unsicher bist: Nimm Weg 1.
+
+1. Öffne auf dem Handy [die neueste Version](https://github.com/Nileneb/ukde-translator/releases/latest) und tippe unter **Assets** auf die Datei mit der Endung **`.apk`**.
+2. Öffne die heruntergeladene Datei. Android meldet, dass die Installation aus dieser Quelle nicht erlaubt ist. Tippe auf **Einstellungen** und aktiviere **„Dieser Quelle vertrauen“** bzw. **„Aus dieser Quelle zulassen“**.
+3. Tippe auf **Installieren**. Google Play Protect warnt eventuell vor einer „unbekannten App“. Das ist bei Apps außerhalb des Play Stores normal. Fahre nur fort, wenn du die Datei selbst von der offiziellen GitHub-Seite geladen hast.
+4. **Erlaubnis wieder ausschalten:** Einstellungen → Apps → Spezieller Zugriff (Samsung: Einstellungen → Apps → ⋮ → Spezieller Zugriff) → **Unbekannte Apps installieren** → Chrome (bzw. die App aus Schritt 2) → **aus**.
+5. App öffnen und die Sprachmodelle laden.
+
+**Echtheit prüfen (für Fortgeschrittene):** Jede offizielle Version ist mit demselben Schlüssel signiert. SHA-256 des Zertifikats:
+`49:A2:BC:C4:0C:5C:88:BA:EB:C4:6C:16:B7:62:A9:CA:34:69:5B:18:26:F8:B4:2A:1B:B4:2A:D0:81:71:2E:0D`
+Prüfen z. B. mit `apksigner verify --print-certs app.apk`. Updates lassen sich nur über eine Version mit genau dieser Signatur installieren. Meldet Android beim Update einen Signaturkonflikt, stammt die Datei **nicht** von uns: nicht installieren!
+
+**UK:** **Вимоги:** Android 8 або новіший, близько 2 ГБ вільної пам'яті. Під час першого запуску застосунок один раз завантажує мовні моделі (≈1,3 ГБ, краще через Wi-Fi), далі все працює без інтернету.
+
+**Спосіб 1, рекомендований: Google Play (бета-тест).** Напиши на **bene@linn.games** адресу свого Google-акаунта. Ти отримаєш посилання-запрошення і встановиш застосунок звичайним способом через Google Play, з автоматичними оновленнями.
+
+**Спосіб 2: APK з GitHub, лише якщо ти знаєш, що робиш.**
+
+> [!CAUTION]
+> Android блокує застосунки поза Play Store **недарма**. Дозвіл **«Встановлення невідомих застосунків»** вимикає важливий захист. Шахраї навмисно надсилають APK-файли через WhatsApp, Telegram чи SMS, щоб красти банківські дані або переписки.
+>
+> - Завантажуй APK **лише** з офіційної сторінки [github.com/Nileneb/ukde-translator/releases](https://github.com/Nileneb/ukde-translator/releases), **ніколи** з месенджера і ніколи, якщо хтось надіслав тобі файл, навіть «від нас».
+> - Дозволяй встановлення **лише для одного застосунку**, яким відкриваєш файл (напр. Chrome), і **потім вимкни дозвіл**.
+> - Якщо сумніваєшся, обери спосіб 1.
+
+1. Відкрий на телефоні [найновішу версію](https://github.com/Nileneb/ukde-translator/releases/latest) і в розділі **Assets** торкнися файлу із закінченням **`.apk`**.
+2. Відкрий завантажений файл. Android повідомить, що встановлення з цього джерела заборонене. Торкнися **Налаштування** й увімкни **«Дозволити з цього джерела»**.
+3. Торкнися **Встановити**. Google Play Protect може попередити про «невідомий застосунок». Для застосунків поза Play Store це нормально. Продовжуй лише тоді, коли сама завантажила файл з офіційної сторінки GitHub.
+4. **Вимкни дозвіл знову:** Налаштування → Застосунки → Спеціальний доступ (Samsung: Налаштування → Програми → ⋮ → Спеціальний доступ) → **Встановлення невідомих застосунків** → Chrome → **вимкнути**.
+5. Відкрий застосунок і завантаж мовні моделі.
+
+**Перевірка справжності:** SHA-256 сертифіката наведено вище. Якщо під час оновлення Android повідомляє про конфлікт підписів, файл **не від нас**: не встановлюй його!
 
 ---
 

@@ -7,6 +7,9 @@ import json
 import time
 from pathlib import Path
 
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # WHY: cuda12.py lives in models/, script runs from distill/
 import cuda12  # noqa: F401  (must precede ctranslate2)
 import ctranslate2
 import sentencepiece as spm
