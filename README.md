@@ -176,11 +176,15 @@ Wir suchen **zweisprachige Menschen** (Deutsch + Ukrainisch), am liebsten mit Pf
 | Der ukrainische Wegweiser oben | [README.md](#довідник-робота-медсестрою-в-німеччині) |
 | Die App selbst: Was wird falsch übersetzt? | [Releases](https://github.com/Nileneb/ukde-translator/releases) |
 
+**Tester:innen für Google Play gesucht:** Damit die App aus einer vertrauenswürdigen Quelle kommt, soll sie in den Play Store. Google verlangt dafür einen geschlossenen Test mit mindestens 12 Personen über 14 Tage am Stück. Wir suchen rund 20 Menschen mit Android-Handy und starten, sobald genug zusammen sind. Nötig ist nur die E-Mail-Adresse deines Google-Kontos.
+
 Rückmeldung bitte als [Issue auf GitHub](https://github.com/Nileneb/ukde-translator/issues/new?template=uebersetzung.yml) oder per E-Mail an **bene@linn.games**, gern auch formlos, als Foto oder Liste. Wer möchte, wird hier namentlich als Prüfer:in genannt.
 
 **UK:** Цей застосунок і довідник створені на волонтерських засадах. Ніхто в команді не володіє **одночасно німецькою та українською**: український текст створила програма-перекладач, його ще не перевірили носії мови. Особливо медичні терміни машини часто перекладають неправильно, а помилка тут може зашкодити пацієнтам.
 
-Ми шукаємо **людей, які володіють обома мовами** (німецькою та українською), найкраще з досвідом у медицині чи догляді, а також **громадські організації, консультаційні центри та школи догляду**, що працюють з українськими медсестрами. Навіть 30 хвилин дуже допоможуть. Файли для перевірки — у таблиці вище. Відгуки надсилай через [GitHub](https://github.com/Nileneb/ukde-translator/issues/new?template=uebersetzung.yml) або на **bene@linn.games**, у будь-якій формі: список, фото, кілька речень.
+Ми шукаємо **людей, які володіють обома мовами** (німецькою та українською), найкраще з досвідом у медицині чи догляді, а також **громадські організації, консультаційні центри та школи догляду**, що працюють з українськими медсестрами. Навіть 30 хвилин дуже допоможуть. Файли для перевірки — у таблиці вище. **Шукаємо тестувальників для Google Play:** щоб застосунок був із надійного джерела, ми хочемо опублікувати його в Play Store. Для цього Google вимагає закрите тестування: щонайменше 12 людей протягом 14 днів поспіль. Шукаємо близько 20 людей з Android-телефоном і почнемо, щойно наберемо достатньо. Потрібна лише адреса твого Google-акаунта.
+
+Відгуки надсилай через [GitHub](https://github.com/Nileneb/ukde-translator/issues/new?template=uebersetzung.yml) або на **bene@linn.games**, у будь-якій формі: список, фото, кілька речень.
 
 ---
 
