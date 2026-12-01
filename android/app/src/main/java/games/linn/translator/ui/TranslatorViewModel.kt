@@ -12,9 +12,9 @@ import games.linn.translator.engine.Lang
 import games.linn.translator.engine.ModelDownloader
 import games.linn.translator.engine.ModelPaths
 import games.linn.translator.engine.OcrEngine
+import games.linn.translator.engine.SherpaAsrEngine
 import games.linn.translator.engine.TranslatorEngine
 import games.linn.translator.engine.TtsEngine
-import games.linn.translator.engine.WhisperEngine
 import games.linn.translator.input.SpeechRecorder
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.FlowPreview
@@ -69,7 +69,7 @@ class TranslatorViewModel(app: Application) : AndroidViewModel(app) {
     private val ttsThread = Executors.newSingleThreadExecutor().asCoroutineDispatcher()
 
     private val mt = mutableMapOf<Direction, TranslatorEngine>()
-    private var whisper: WhisperEngine? = null
+    private var asr: SherpaAsrEngine? = null
     private var recorder: SpeechRecorder? = null
     private var tts: TtsEngine? = null
     private val ocr = OcrEngine(paths)
@@ -99,7 +99,7 @@ class TranslatorViewModel(app: Application) : AndroidViewModel(app) {
                 }
                 _state.update { it.copy(status = ModelStatus.Ready) }
                 withContext(sttThread) {
-                    whisper = WhisperEngine.load(paths.whisper)
+                    asr = SherpaAsrEngine.load(paths.asr)
                     recorder = SpeechRecorder(paths.vad)
                 }
                 withContext(ttsThread) { tts = TtsEngine(getApplication(), paths).also { it.load() } }
@@ -185,7 +185,7 @@ class TranslatorViewModel(app: Application) : AndroidViewModel(app) {
     /** Record [lang] speech, transcribe, translate; in conversation mode also speak the result. */
     fun listen(lang: Lang, speakResult: Boolean) {
         val rec = recorder ?: return
-        val stt = whisper ?: return
+        val stt = asr ?: return
         if (_state.value.listening != null) { rec.stop(); return }
         stopSpeaking()
         _state.update { it.copy(listening = lang, direction = Direction(lang, lang.other), error = null) }
@@ -198,7 +198,7 @@ class TranslatorViewModel(app: Application) : AndroidViewModel(app) {
                     return@launch
                 }
                 val t0 = SystemClock.elapsedRealtime()
-                val text = withContext(sttThread) { stt.transcribe(pcm, lang) }
+                val text = withContext(sttThread) { stt.transcribe(pcm) }
                 val sttMs = SystemClock.elapsedRealtime() - t0
                 _state.update { it.copy(transcribing = false, input = text) }
                 val t1 = SystemClock.elapsedRealtime()
@@ -252,7 +252,7 @@ class TranslatorViewModel(app: Application) : AndroidViewModel(app) {
         recorder?.stop()
         tts?.close()
         recorder?.close()
-        whisper?.close()
+        asr?.close()
         mt.values.forEach { it.close() }
         ocr.close()
         listOf(mtThread, sttThread, ttsThread).forEach { it.close() }

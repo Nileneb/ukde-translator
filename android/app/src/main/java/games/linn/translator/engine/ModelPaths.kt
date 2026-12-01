@@ -8,7 +8,8 @@ class ModelPaths(context: Context) {
     val root: File = File(context.getExternalFilesDir(null), "models")
 
     fun mt(direction: Direction) = File(root, "mt/${direction.key}")
-    val whisper get() = File(root, "stt/ggml-small-q5_1.bin")
+    /** NeMo Parakeet-TDT transducer (encoder/decoder/joiner.int8.onnx + tokens.txt). */
+    val asr get() = File(root, "asr")
     val vad get() = File(root, "vad/silero_vad.onnx")
     fun ttsDir(lang: Lang) = File(root, "tts/${lang.code}")
     /** Tesseract wants the parent of the `tessdata` folder. */
@@ -18,7 +19,7 @@ class ModelPaths(context: Context) {
         for (d in listOf(Direction.UK_DE, Direction.DE_UK)) {
             if (!File(mt(d), "model.bin").exists()) add("mt/${d.key}")
         }
-        if (!whisper.exists()) add("stt/${whisper.name}")
+        if (!File(asr, "encoder.int8.onnx").exists()) add("asr")
         if (!vad.exists()) add("vad/${vad.name}")
         for (l in Lang.entries) {
             if (ttsDir(l).listFiles { f -> f.extension == "onnx" }.isNullOrEmpty()) add("tts/${l.code}")

@@ -12,7 +12,7 @@ import java.util.concurrent.atomic.AtomicBoolean
 
 /**
  * Records 16 kHz mono audio until the speaker pauses (Silero VAD) or [stop] is called.
- * Returns only the voiced audio so whisper doesn't hallucinate on silence.
+ * Returns only the voiced audio so the recognizer never sees long silence.
  */
 class SpeechRecorder(vadModel: File) : AutoCloseable {
     private val vad = Vad(

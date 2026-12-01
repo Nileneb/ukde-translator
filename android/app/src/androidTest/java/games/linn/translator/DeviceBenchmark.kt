@@ -7,7 +7,6 @@ import androidx.test.platform.app.InstrumentationRegistry
 import games.linn.translator.engine.Lang
 import games.linn.translator.engine.SherpaAsrEngine
 import games.linn.translator.engine.TranslatorEngine
-import games.linn.translator.engine.WhisperEngine
 import org.json.JSONObject
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -35,33 +34,6 @@ class DeviceBenchmark {
                     val times = src.map { s -> SystemClock.elapsedRealtime().let { t -> e.translate(s); SystemClock.elapsedRealtime() - t } }.sorted()
                     val words = src.sumOf { it.split(" ").size } / src.size
                     log("mt ${dir.name} threads=$threads p50=${times[times.size / 2]}ms p95=${times[times.size * 95 / 100]}ms (avg $words words/sentence)")
-                }
-            }
-        }
-    }
-
-    @Test fun speech() {
-        val refs = JSONObject(File(root, "audio/refs.json").readText())
-        val models = listOf(File(root, "stt/ggml-base-q5_1.bin"), File(root, "../models/stt/ggml-small-q5_1.bin"))
-        for (model in models) {
-            assertTrue("missing $model", model.exists())
-            val loadT = SystemClock.elapsedRealtime()
-            WhisperEngine.load(model).use { w ->
-                log("stt ${model.name} load=${SystemClock.elapsedRealtime() - loadT}ms")
-                for (threads in listOf(4, 6)) {
-                    for (lang in Lang.entries) {
-                        var audioMs = 0L; var procMs = 0L; var errs = 0; var words = 0
-                        for (name in refs.keys().asSequence().filter { it.startsWith(lang.code) }.sorted()) {
-                            val pcm = readWav(File(root, "audio/$name"))
-                            val t = SystemClock.elapsedRealtime()
-                            val hyp = w.transcribe(pcm, lang, threads)
-                            procMs += SystemClock.elapsedRealtime() - t
-                            audioMs += pcm.size / 16
-                            val (e, n) = wer(refs.getString(name), hyp)
-                            errs += e; words += n
-                        }
-                        log("stt ${model.name} $lang threads=$threads RTF=${"%.2f".format(procMs.toFloat() / audioMs)} WER=${"%.1f".format(100f * errs / words)}% (${audioMs / 1000}s audio)")
-                    }
                 }
             }
         }

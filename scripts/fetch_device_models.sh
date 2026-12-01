@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Assembles device-models/ (pushed to the phone) and the sherpa-onnx AAR (needed to build).
-# Requires models/out/{uk-de,de-uk}-big from models/convert.py and whisper small-q5_1 from models/cache.
+# Requires models/out/{uk-de,de-uk}-big from models/convert.py.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -12,14 +12,22 @@ REL=https://github.com/k2-fsa/sherpa-onnx/releases/download
 aar=android/app/libs/sherpa-onnx.aar
 [ -f "$aar" ] || curl -sSfL -o "$aar" "$REL/v$SHERPA_VERSION/sherpa-onnx-$SHERPA_VERSION.aar"
 
-mkdir -p "$OUT"/{mt,stt,tts,vad,tessdata}
+mkdir -p "$OUT"/{mt,asr,tts,vad,tessdata}
+rm -rf "$OUT/stt"
 for dir in uk-de de-uk; do
   rm -rf "$OUT/mt/$dir"
   cp -r "models/out/$dir-$MT_VARIANT" "$OUT/mt/$dir"
   rm -f "$OUT/mt/$dir/flores.hyp"
 done
 
-cp -u models/cache/whisper.cpp/models/ggml-small-q5_1.bin "$OUT/stt/"
+# Parakeet-TDT 0.6B v3: on a Galaxy A56 9.7 % / 5.8 % WER (uk/de), 3 s utterance in ~0.3 s (DeviceBenchmark).
+ASR=sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8
+if [ ! -f "$OUT/asr/encoder.int8.onnx" ]; then
+  tmp="$(mktemp -d)"
+  curl -sSfL "$REL/asr-models/$ASR.tar.bz2" | tar xj -C "$tmp"
+  cp "$tmp/$ASR"/{encoder,decoder,joiner}.int8.onnx "$tmp/$ASR/tokens.txt" "$OUT/asr/"
+  rm -rf "$tmp"
+fi
 
 for v in uk:uk_UA-ukrainian_tts-medium de:de_DE-thorsten-medium; do
   lang="${v%%:*}" name="vits-piper-${v#*:}"

@@ -4,6 +4,3 @@
 [submodule "android/app/src/main/cpp/third_party/sentencepiece"]
 	path = android/app/src/main/cpp/third_party/sentencepiece
 	url = https://github.com/google/sentencepiece
-[submodule "android/app/src/main/cpp/third_party/whisper.cpp"]
-	path = android/app/src/main/cpp/third_party/whisper.cpp
-	url = https://github.com/ggml-org/whisper.cpp

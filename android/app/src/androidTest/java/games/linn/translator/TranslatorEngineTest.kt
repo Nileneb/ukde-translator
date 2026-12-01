@@ -14,7 +14,7 @@ import games.linn.translator.engine.ModelPaths
 import games.linn.translator.engine.OcrEngine
 import games.linn.translator.engine.TtsEngine
 import games.linn.translator.engine.TranslatorEngine
-import games.linn.translator.engine.WhisperEngine
+import games.linn.translator.engine.SherpaAsrEngine
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -64,12 +64,13 @@ class TranslatorEngineTest {
         }
     }
 
-    @Test fun whisperLoadsAndHandlesSilence() {
-        assertTrue(paths.whisper.exists())
-        WhisperEngine.load(paths.whisper).use { w ->
+    @Test fun asrHandlesSilence() {
+        assertTrue(paths.missing().isEmpty())
+        SherpaAsrEngine.load(paths.asr).use { asr ->
             val t = SystemClock.elapsedRealtime()
-            w.transcribe(FloatArray(16000), Lang.UK)
-            Log.i(TAG, "whisper 1 s silence: ${SystemClock.elapsedRealtime() - t} ms")
+            val out = asr.transcribe(FloatArray(16000))
+            Log.i(TAG, "asr 1 s silence: '$out' ${SystemClock.elapsedRealtime() - t} ms")
+            assertTrue("hallucinated '$out'", out.length < 5)
         }
     }
 
@@ -98,16 +99,16 @@ class TranslatorEngineTest {
     }
 
     /** TTS -> STT round trip: proves both voices produce intelligible speech without a microphone. */
-    @Test fun ttsWhisperRoundTrip() {
+    @Test fun ttsAsrRoundTrip() {
         assertTrue(paths.missing().isEmpty())
         val ctx = InstrumentationRegistry.getInstrumentation().targetContext
         TtsEngine(ctx, paths).use { tts ->
             tts.load()
-            WhisperEngine.load(paths.whisper).use { stt ->
+            SherpaAsrEngine.load(paths.asr).use { stt ->
                 for ((lang, text) in listOf(Lang.UK to "Де знаходиться найближча аптека?", Lang.DE to "Wo ist die nächste Apotheke?")) {
                     val (pcm, rate) = tts.synthesize(text, lang)
                     val t = SystemClock.elapsedRealtime()
-                    val heard = stt.transcribe(resample(pcm, rate, 16000), lang)
+                    val heard = stt.transcribe(resample(pcm, rate, 16000))
                     Log.i(TAG, "roundtrip $lang: '$text' -> '$heard' (stt ${SystemClock.elapsedRealtime() - t} ms, ${pcm.size * 1000L / rate} ms audio)")
                     val key = if (lang == Lang.UK) "аптек" else "Apotheke"
                     assertTrue("'$heard' should contain '$key'", heard.contains(key, ignoreCase = true))
