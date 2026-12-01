@@ -1,16 +1,152 @@
-# Offline-Übersetzer Ukrainisch ↔ Deutsch (Android)
+# Offline-Übersetzer Ukrainisch ↔ Deutsch für die Pflege (Android)
 
-Text, Sprache, Kamera und Vorlesen, alles auf dem Gerät und ohne Netz. Übersetzt wird direkt UK↔DE, ohne Umweg über Englisch.
+**DE:** Eine kostenlose App für ukrainische Pflegekräfte in Deutschland. Sie übersetzt Text, Sprache und Fotos (z. B. Briefe, Schilder, Formulare) zwischen Ukrainisch und Deutsch und liest die Übersetzung vor. Alles läuft **auf dem Handy, ohne Internet**: Gespräche mit Patient:innen und Kolleg:innen verlassen das Gerät nie.
+
+**UK:** Безкоштовний застосунок для українських медсестер і доглядальниць у Німеччині. Перекладає текст, мовлення та фото (листи, вивіски, бланки) між українською та німецькою і озвучує переклад. Усе працює **на телефоні без інтернету**: розмови з пацієнтами та колегами ніколи не залишають пристрій.
+
+- [Wegweiser: Als Pflegekraft in Deutschland arbeiten](#wegweiser-als-pflegekraft-in-deutschland-arbeiten)
+- [Довідник: робота медсестрою в Німеччині](#довідник-робота-медсестрою-в-німеччині)
+- [Technik](#technik) · [Lizenzen](#lizenzen)
+
+---
+
+## Wegweiser: Als Pflegekraft in Deutschland arbeiten
+
+> Stand: Dezember 2026. Allgemeine Orientierung, keine Rechtsberatung. Verbindlich entscheiden die zuständigen Behörden.
+
+### 1. Aufenthalt und Arbeitserlaubnis
+- Wer aus der Ukraine geflüchtet ist, bekommt **vorübergehenden Schutz nach § 24 AufenthG**. Die EU hat ihn bis **4. März 2028** verlängert.
+- Mit diesem Titel darfst du **sofort jede Arbeit annehmen**. Eine Zustimmung der Arbeitsagentur ist nicht nötig.
+- Für die Zeit danach gibt es eigene Aufenthaltstitel für Fachkräfte:
+  - **§ 16d**: Arbeiten, während die Anerkennung läuft (Anerkennungspartnerschaft).
+  - **§ 18a**: anerkannte Pflegefachkraft.
+
+### 2. Anerkennung als Pflegefachkraft
+1. **Antrag beim Landesamt des Bundeslands**, in dem du arbeiten willst. Welche Stelle zuständig ist, zeigt der [Anerkennungs-Finder](https://www.anerkennung-in-deutschland.de).
+2. **Unterlagen:** Diplom, Fächer- und Stundenübersicht, Nachweise über Berufserfahrung, Lebenslauf, Pass, Führungszeugnis und ärztliches Attest. Dazu beglaubigte Übersetzungen, meist mit **Apostille**.
+3. **Ergebnis:** Ukrainische Abschlüsse werden fast immer **mit Auflagen** anerkannt. Du kannst auf die lange Gleichwertigkeitsprüfung **verzichten** (§ 40 Abs. 3a PflBG) und direkt eine Ausgleichsmaßnahme wählen:
+   - **Kenntnisprüfung**: mündlicher und praktischer Teil des deutschen Examens, meist mit Vorbereitungskurs, **oder**
+   - **Anpassungslehrgang**: meist 6–12 Monate im Betrieb.
+   
+   Achtung: Der Verzicht ist **unwiderruflich**, und deine Berufserfahrung zählt dann nicht mehr. Lass dich vorher beraten.
+4. **Deutsch B2** (in manchen Ländern B2 Pflege) ist fast immer Pflicht und dauert von null etwa 9–12 Monate.
+5. **Bis zur Anerkennung** darfst du als **Pflegehelfer:in** arbeiten und verdienst ab dem ersten Monat.
+6. **Kosten:** Verfahren ca. 100–600 €, dazu Übersetzungen. Sprachkurs, Vorbereitungskurs und Anpassungslehrgang zahlt oft der Arbeitgeber, also danach fragen.
+
+Kostenlose Beratung: [Anerkennung in Deutschland](https://www.anerkennung-in-deutschland.de), [ZSBA – Zentrale Servicestelle Berufsanerkennung](https://www.anerkennung-in-deutschland.de/html/de/pro/zsba.php), [IQ Netzwerk](https://www.netzwerk-iq.de), [Make it in Germany](https://www.make-it-in-germany.com).
+
+### 3. Deine Rechte
+- **Pflegemindestlohn** in Altenpflege und Krankenpflege (seit 1. Juli 2026, brutto pro Stunde):
+  - Pflegehilfskräfte: **16,52 €**
+  - qualifizierte Pflegehilfskräfte: **17,80 €**
+  - Pflegefachkräfte: **21,03 €**
+  - Ab 1. Juli 2027: 16,95 € / 18,26 € / 21,58 €
+- **Schriftlicher Arbeitsvertrag**, den du **verstehst**. Lass ihn dir übersetzen, z. B. mit dieser App, und unterschreib nichts, was du nicht verstehst.
+- **Mindestens 20 Urlaubstage** bei einer 5-Tage-Woche. **Lohn bei Krankheit** für 6 Wochen. Gesetzliche Kranken-, Renten- und Arbeitslosenversicherung.
+- **Dein Pass gehört dir.** Kein Arbeitgeber, Vermittler oder Vermieter darf ihn behalten.
+- **Vermittler dürfen von dir höchstens 2.000 € verlangen**, und zwar **erst nach** einem zustande gekommenen Arbeitsvertrag (§ 296 SGB III). **Vorschüsse sind verboten.** Seriöse Vermittler nehmen von Pflegekräften **gar nichts**, sie werden vom Arbeitgeber bezahlt.
+- **Wohnung und Job sind zwei getrennte Verträge.** Kündigst du den Job, darfst du deshalb nicht die Wohnung verlieren, und umgekehrt.
+- **Rückzahlungsklauseln** (z. B. für Sprachkurse) sind nur in engen Grenzen erlaubt und oft unwirksam. Lass sie prüfen.
+
+### 4. Warnzeichen unseriöser Anbieter
+- Geld **vorab**: Gebühren, „Bearbeitung“, „Visum“, „Garantie“.
+- Pass, Diplom oder Bankkarte sollen bei ihnen „sicher verwahrt“ werden.
+- Wohnung nur zusammen mit dem Job, Miete wird direkt vom Lohn abgezogen, Schulden beim Vermittler.
+- Kein schriftlicher Vertrag, kein Vertrag auf Ukrainisch, Druck nach dem Motto „heute unterschreiben oder der Platz ist weg“.
+- Versprechen wie „**sofort Fachkraft**, 4.000 € netto“ ohne Anerkennung.
+- Kontakt nur über Messenger oder Dating-Apps, kein Impressum, keine Firmenadresse.
+- **Heirat** als „schnelle Lösung“ für Aufenthalt oder Job. Für Ukrainer:innen ist das **nicht nötig**, du hast mit § 24 schon ein Aufenthaltsrecht.
+- Du darfst nicht allein telefonieren, dein Handy wird kontrolliert, du wirst isoliert.
+
+Positiv erkennbar: das staatliche Gütesiegel [**„Faire Anwerbung Pflege Deutschland“**](https://www.faire-anwerbung-pflege-deutschland.de) (Arbeitgeber zahlt, Pflegekraft zahlt nichts).
+
+### 5. Hilfe, kostenlos und vertraulich
+| Was | Wer | Kontakt |
+|---|---|---|
+| Notfall | Polizei / Rettung | **110** / **112** |
+| Gewalt, Ausbeutung, Frauenhandel, 24 h, **auch auf Ukrainisch** | Hilfetelefon „Gewalt gegen Frauen“ | **08000 116 016** |
+| Arbeitsrecht, Lohn, Vertrag, mehrsprachig | Faire Integration | [faire-integration.de](https://www.faire-integration.de) |
+| Verdacht auf Menschenhandel oder Ausbeutung | KOK e.V. (Fachberatungsstellen bundesweit) | [kok-gegen-menschenhandel.de](https://www.kok-gegen-menschenhandel.de) |
+| Anerkennung des Berufs | Anerkennung in Deutschland / ZSBA | [anerkennung-in-deutschland.de](https://www.anerkennung-in-deutschland.de) |
+| Allgemeine Infos für Ukrainer:innen | Bundesregierung | [germany4ukraine.de](https://www.germany4ukraine.de) |
+
+---
+
+## Довідник: робота медсестрою в Німеччині
+
+> Станом на грудень 2026 року. Загальна орієнтація, не юридична консультація. Остаточні рішення ухвалюють відповідні органи.
+
+### 1. Перебування та дозвіл на роботу
+- Особи, які втекли з України, отримують **тимчасовий захист за § 24 AufenthG**. ЄС продовжив його до **4 березня 2028 року**.
+- З цим статусом ти **можеш одразу працювати на будь-якій роботі**. Згода служби зайнятості не потрібна.
+- На подальший час є окремі дозволи для фахівців:
+  - **§ 16d**: робота під час процедури визнання.
+  - **§ 18a**: визнана медсестра.
+
+### 2. Визнання диплома медсестри
+1. **Заява до земельного відомства** тієї федеральної землі, де ти хочеш працювати. Яке відомство відповідає за твій випадок, показує [Anerkennungs-Finder](https://www.anerkennung-in-deutschland.de).
+2. **Документи:** диплом, додаток із предметами та годинами, підтвердження досвіду роботи, резюме, паспорт, довідка про несудимість і медична довідка. До них потрібні засвідчені переклади, зазвичай з **апостилем**.
+3. **Результат:** українські дипломи майже завжди визнають **з умовами**. Можна **відмовитися** від тривалої перевірки рівноцінності (§ 40 Abs. 3a PflBG) і одразу обрати компенсаційний захід:
+   - **Kenntnisprüfung**: усна та практична частина німецького іспиту, зазвичай після підготовчого курсу, **або**
+   - **Anpassungslehrgang**: адаптаційне навчання на роботі, зазвичай 6–12 місяців.
+   
+   Увага: відмова **остаточна**, і твій досвід роботи тоді вже не враховується. Перед рішенням проконсультуйся.
+4. **Німецька мова рівня B2** (у деяких землях B2 для медицини) потрібна майже завжди. З нуля це приблизно 9–12 місяців навчання.
+5. **До визнання** ти можеш працювати **помічницею з догляду (Pflegehelferin)** і отримувати зарплату з першого місяця.
+6. **Витрати:** процедура ≈ 100–600 € плюс переклади. Мовний курс, підготовку та адаптаційне навчання часто оплачує роботодавець, тож обов'язково запитай.
+
+Безкоштовні консультації: [Anerkennung in Deutschland](https://www.anerkennung-in-deutschland.de) (є українською), [ZSBA](https://www.anerkennung-in-deutschland.de/html/de/pro/zsba.php), [IQ Netzwerk](https://www.netzwerk-iq.de), [Make it in Germany](https://www.make-it-in-germany.com/uk/).
+
+### 3. Твої права
+- **Мінімальна зарплата в догляді** (з 1 липня 2026 року, брутто за годину):
+  - помічниці з догляду: **16,52 €**
+  - кваліфіковані помічниці: **17,80 €**
+  - медсестри (Pflegefachkraft): **21,03 €**
+  - З 1 липня 2027 року: 16,95 € / 18,26 € / 21,58 €
+- **Письмовий трудовий договір**, який ти **розумієш**. Перекладай його, наприклад цим застосунком, і не підписуй нічого незрозумілого.
+- **Щонайменше 20 днів відпустки** при п'ятиденному робочому тижні. **Оплата лікарняних** протягом 6 тижнів. Державне медичне, пенсійне страхування та страхування на випадок безробіття.
+- **Твій паспорт належить тобі.** Жоден роботодавець, посередник чи орендодавець не має права його забирати.
+- **Посередник може вимагати від тебе щонайбільше 2 000 €**, і **лише після** укладення трудового договору (§ 296 SGB III). **Передоплати заборонені.** Сумлінні посередники **взагалі нічого не беруть** від медсестер, їм платить роботодавець.
+- **Житло і робота — це два окремі договори.** Якщо ти звільняєшся з роботи, ти не повинна через це втратити житло, і навпаки.
+- **Умови про повернення витрат** (наприклад, за мовні курси) дозволені лише в чітких межах і часто недійсні. Покажи їх фахівцеві.
+
+### 4. Ознаки несумлінних посередників
+- Гроші **наперед**: «збір», «оформлення», «віза», «гарантія».
+- Паспорт, диплом або банківську картку пропонують «зберігати» в них.
+- Житло лише разом із роботою, оренду вираховують із зарплати, борги перед посередником.
+- Немає письмового договору або договору українською, тиск на кшталт «підпиши сьогодні, бо місце зникне».
+- Обіцянки на зразок «**одразу медсестрою**, 4 000 € чистими» без визнання диплома.
+- Контакт лише через месенджери чи сайти знайомств, немає адреси фірми та Impressum.
+- **Шлюб** як «швидке рішення» для перебування чи роботи. Для українок це **не потрібно**: за § 24 у тебе вже є право на перебування.
+- Тобі не дають телефонувати наодинці, контролюють телефон, ізолюють.
+
+Добрий знак: державний знак якості [**«Faire Anwerbung Pflege Deutschland»**](https://www.faire-anwerbung-pflege-deutschland.de) (платить роботодавець, медсестра не платить нічого).
+
+### 5. Допомога, безкоштовно та конфіденційно
+| Що | Хто | Контакт |
+|---|---|---|
+| Екстрена ситуація | Поліція / швидка допомога | **110** / **112** |
+| Насильство, експлуатація, торгівля людьми, цілодобово, **українською** | Hilfetelefon «Gewalt gegen Frauen» | **08000 116 016** |
+| Трудове право, зарплата, договір, кількома мовами | Faire Integration | [faire-integration.de](https://www.faire-integration.de) |
+| Підозра на торгівлю людьми чи експлуатацію | KOK e.V. (консультаційні центри по всій країні) | [kok-gegen-menschenhandel.de](https://www.kok-gegen-menschenhandel.de) |
+| Визнання професії | Anerkennung in Deutschland / ZSBA | [anerkennung-in-deutschland.de](https://www.anerkennung-in-deutschland.de) |
+| Загальна інформація для українців | Уряд Німеччини | [germany4ukraine.de](https://www.germany4ukraine.de) |
+
+Quellen / Джерела: [EU-Verlängerung § 24 (Der Paritätische)](https://www.der-paritaetische.de/alle-meldungen/eu-kommission-und-eu-mitgliedstaaten-einigen-sich-auf-verlaengerung-des-voruebergehenden-schutzes-fuer-gefluechtete-aus-der-ukraine-bis-zum-04-maerz-2028/), [Pflegemindestlohn (Bundesregierung)](https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-altenpflege-steigt-2216632), [§ 296 SGB III](https://www.gesetze-im-internet.de/sgb_3/__296.html), [Hilfetelefon – Infoblatt Ukraine](https://www.laekh.de/fileadmin/user_upload/Aktuelles/Ukrainehilfe/Hilfetelefon_Infoblatt_gefluechtete_Frauen_Ukraine.pdf), [LAGeSo Berlin – ukrainische Fachkräfte](https://www.berlin.de/lageso/gesundheit/berufe-im-gesundheitswesen/ausbildung-ausserhalb-der-europaeischen-union-drittstaat/information_ukrainische_fachkraefte_deutsch.pdf), [Verzicht auf Gleichwertigkeitsprüfung](https://www.medizin.jobs/magazin/ratgeber/verzicht-gleichwertigkeitspruefung-pflege).
+
+---
+
+## Technik
 
 | Stufe | Engine | Modell | Größe |
 |---|---|---|---|
-| Übersetzung | CTranslate2 int8 (ruy) | OPUS-MT tc-big `zle-de` / `de-zle` | 2× 246 MB |
+| Übersetzung | CTranslate2 int8 (ruy, NEON) | OPUS-MT tc-big `zle-de` / `de-zle` | 2× 246 MB |
 | Sprache → Text | sherpa-onnx (NeMo-Transducer) | Parakeet-TDT 0.6B v3 int8 | 640 MB |
 | Sprachende | Silero VAD (sherpa-onnx) | | 0,6 MB |
 | Text → Sprache | Piper über sherpa-onnx | `uk_UA-ukrainian_tts`, `de_DE-thorsten` | 134 MB |
 | Kamera | Tesseract 5 LSTM | `ukr`, `deu` (tessdata_fast) | 5 MB |
 
-## Messwerte
+### Messwerte
 
 FLORES-200 devtest, Beam 2. Latenz auf dem Laptop-CPU mit 4 Threads, Batch 1 (`models/eval.py`):
 
@@ -21,7 +157,7 @@ FLORES-200 devtest, Beam 2. Latenz auf dem Laptop-CPU mit 4 Threads, Batch 1 (`m
 | base | de→uk | 42.4 | 14.5 | 87 |
 | **tc-big** | de→uk | **52.9** | **23.7** | 304 |
 
-### Galaxy A56 (Exynos 1580), `DeviceBenchmark`
+Galaxy A56 (Exynos 1580), `DeviceBenchmark`:
 
 | Spracherkennung | WER uk | WER de | 3-s-Äußerung |
 |---|---|---|---|
@@ -29,23 +165,31 @@ FLORES-200 devtest, Beam 2. Latenz auf dem Laptop-CPU mit 4 Threads, Batch 1 (`m
 | NeMo FastConformer int8 (133 MB, Option für schwache Geräte) | 16,2 % | 8,9 % | ~100 ms |
 | **Parakeet-TDT 0.6B v3 int8** | **9,7 %** | **5,8 %** | **~290 ms** |
 
-Übersetzung auf dem Handy mit 4 Threads und FLORES-Sätzen von ~20 Wörtern: base liegt im Median bei 0,9 s, tc-big bei 1,6–1,9 s. Kurze Alltagssätze brauchen mit tc-big ~350–450 ms. Das destillierte Modell (Phase 4) soll diese Zeit deutlich senken.
+Übersetzung auf dem Handy mit 4 Threads und FLORES-Sätzen von ~20 Wörtern: base liegt im Median bei 0,9 s, tc-big bei 1,6–1,9 s. Kurze Alltagssätze brauchen mit tc-big ~350–450 ms. Ein eigenes destilliertes Modell mit Pflege-Wortschatz soll diese Zeit deutlich senken (`models/distill/`).
 
-## Setup
+### Setup
 ```bash
 scripts/setup_android_sdk.sh            # JDK 21, SDK 37.1, NDK r27c, CMake
 cd models && uv sync && uv run python convert.py && cd ..
 scripts/fetch_device_models.sh          # device-models/ (~1,25 GB) + sherpa-onnx.aar
 source scripts/env.sh
-cd android && ./gradlew assembleDebug   # Emulator: -Pabis=arm64-v8a,x86_64
+cd android && ./gradlew assembleDebug   # Emulator: -Pabis=arm64-v8a,x86_64; Download-URL: -PmodelsUrl=…
 adb install -g app/build/outputs/apk/debug/app-debug.apk
 ../scripts/push_models.sh               # Modelle nach Android/data/games.linn.translator/files/models
-./gradlew connectedDebugAndroidTest     # MT, OCR, TTS, TTS→Whisper-Rundlauf
+./gradlew connectedDebugAndroidTest     # MT, OCR, TTS, TTS→ASR-Rundlauf
 ```
 
-## Bekannte Einschränkungen
-- Lizenzen: piper-phonemize/espeak-ng steht unter GPL-3.0, OPUS-MT unter CC-BY 4.0, die Piper-Stimmen unter CC0 bzw. CC-BY. Vor einer Veröffentlichung prüfen.
-- Der Modell-Download (~1,25 GB, `-PmodelsUrl=…`) braucht noch einen Hosting-Ort. Bis dahin kommen die Modelle per `scripts/push_models.sh` aufs Gerät.
+## Lizenzen
 
-## Nächster Schritt
-Ein eigenes destilliertes Modell (Lehrer NLLB-3.3B, Schüler Marian im Kleinformat, 15–25 MB) soll die Qualität von tc-big bei der Geschwindigkeit von base erreichen. Plan: Phase 4.
+Der Code steht unter **GPL-3.0-or-later** (siehe [LICENSE](LICENSE)). Die App bündelt espeak-ng (über piper-phonemize), das selbst GPL-3.0 ist.
+
+| Komponente | Lizenz |
+|---|---|
+| OPUS-MT tc-big (Helsinki-NLP) | CC-BY-4.0 |
+| Parakeet-TDT 0.6B v3 (NVIDIA) | CC-BY-4.0 |
+| Piper-Stimmen `ukrainian_tts`, `thorsten` | CC0 |
+| CTranslate2 | MIT |
+| sherpa-onnx, Tesseract, SentencePiece | Apache-2.0 |
+| piper-phonemize / espeak-ng | GPL-3.0 |
+| Silero VAD | MIT |
+| Pflege-Wortschatz aus [OPCare](https://github.com/Nileneb/opcare) | AGPL-3.0 (Daten) |

@@ -15,5 +15,7 @@ dependencies = [
   "soundfile>=0.14.0",
   "pyarrow>=26.0.1",
   "sherpa-onnx>=2.0.3",
+  "nvidia-cublas-cu12>=12.9.3.13",
+  "nvidia-cuda-runtime-cu12>=12.9.79",
 ]
 
