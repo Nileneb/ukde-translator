@@ -24,7 +24,7 @@ def main():
     ap.add_argument("src", choices=["de", "uk"])
     ap.add_argument("--shard", type=int, default=200_000)
     ap.add_argument("--beam", type=int, default=4)
-    ap.add_argument("--batch-tokens", type=int, default=12_000)
+    ap.add_argument("--batch-tokens", type=int, default=8_000)
     args = ap.parse_args()
 
     bundle = TEACHER[args.src]
@@ -46,8 +46,20 @@ def main():
         t = time.perf_counter()
         toks = [prefix + src_sp.encode(s, out_type=str) + ["</s>"] for s in chunk]
         # batch_type="tokens" + length-sorted batches inside CT2 keeps the GPU full with mixed lengths.
-        res = model.translate_batch(toks, beam_size=args.beam, max_batch_size=args.batch_tokens,
-                                    batch_type="tokens", max_decoding_length=256)
+        batch_tokens = args.batch_tokens
+        while True:
+            try:
+                res = model.translate_batch(toks, beam_size=args.beam, max_batch_size=batch_tokens,
+                                            batch_type="tokens", max_decoding_length=256)
+                break
+            # WHY(OOM 2026-12-01, shard 2): this GPU also serves prod Ollama (bge-m3 etc.), so free VRAM varies;
+            # long sentences x beam 4 then fail with OOM or, after a failed allocation, "invalid device ordinal".
+            except RuntimeError as e:
+                if not ("out of memory" in str(e) or "cudaError" in str(e)) or batch_tokens <= 1_000:
+                    raise
+                batch_tokens //= 2
+                print(f"shard {i + 1}: {e}; retrying in 30 s with {batch_tokens} batch tokens", flush=True)
+                time.sleep(30)
         hyps = [tgt_sp.decode(r.hypotheses[0]).replace("\n", " ") for r in res]
         (out_dir / f"{i:04d}.src").write_text("\n".join(chunk) + "\n", encoding="utf-8")
         tmp = hyp_file.with_suffix(".tmp")
