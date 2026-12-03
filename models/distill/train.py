@@ -201,23 +201,47 @@ def train(args):
     n_params = sum(p.numel() for p in model.parameters())
     print(f"{n_params / 1e6:.1f}M params, {data.n:,} pairs")
 
-    loss_fn = torch.nn.CrossEntropyLoss(ignore_index=PAD, label_smoothing=0.1)
+    loss_fn = torch.nn.CrossEntropyLoss(ignore_index=PAD, label_smoothing=0.1, reduction="sum")
+
+    def forward_backward(src, tgt, n_tokens):
+        src, tgt = src.to(device, non_blocking=True), tgt.to(device, non_blocking=True)
+        dec_in = torch.cat([torch.full((tgt.size(0), 1), PAD, dtype=torch.long, device=device), tgt[:, :-1]], 1)
+        with torch.autocast("cuda", dtype=torch.bfloat16):
+            logits = model(input_ids=src, attention_mask=(src != PAD), decoder_input_ids=dec_in).logits.float()
+            # CT2 drops the <pad> output row; exclude it from the softmax so both normalise identically. PAD is the
+            # last id, so slicing removes it; masking with -inf instead makes the label-smoothing term infinite.
+            logits = logits[..., :PAD]
+            loss = loss_fn(logits.reshape(-1, logits.size(-1)), tgt.view(-1)) / n_tokens
+        loss.backward()
+        return loss.item()
+
     model.train()
     t0, tokens_seen, loss_acc = time.time(), 0, 0.0
+    # WHY(OOM 2026-12-03, step 0): the GPU also serves prod Ollama, whose models (up to ~5 GB) load at any time.
+    # On OOM the same batch is split into more micro-batches; gradients are summed, so the update is unchanged.
+    micro = 1
     while step < args.steps:
         for idx in data.epoch():
             src, tgt = data.collate(idx)
-            src, tgt = src.to(device, non_blocking=True), tgt.to(device, non_blocking=True)
-            dec_in = torch.cat([torch.full((tgt.size(0), 1), PAD, dtype=torch.long, device=device), tgt[:, :-1]], 1)
-            with torch.autocast("cuda", dtype=torch.bfloat16):
-                logits = model(input_ids=src, attention_mask=(src != PAD), decoder_input_ids=dec_in).logits.float()
-                # CT2 drops the <pad> output row; exclude it from the softmax so both normalise identically.
-                logits[..., PAD] = float("-inf")
-                loss = loss_fn(logits.view(-1, logits.size(-1)), tgt.view(-1))
+            n_tokens = int((tgt != PAD).sum())
             for g in opt.param_groups:
                 g["lr"] = lr_at(step)
-            opt.zero_grad(set_to_none=True)
-            loss.backward()
+            while True:
+                opt.zero_grad(set_to_none=True)
+                try:
+                    loss = sum(forward_backward(s, t, n_tokens)
+                               for s, t in zip(src.tensor_split(micro), tgt.tensor_split(micro)))
+                    break
+                except torch.OutOfMemoryError as e:
+                    if micro >= src.size(0):
+                        raise
+                    oom = str(e).splitlines()[0]
+                # Outside the except block, so the traceback no longer pins the failed step's activations.
+                micro *= 2
+                opt.zero_grad(set_to_none=True)
+                torch.cuda.empty_cache()
+                print(f"step {step}: OOM ({oom}); retrying in 30 s with {micro} micro-batches", flush=True)
+                time.sleep(30)
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             opt.step()
             # WHY: tied embeddings let the output layer push gradients into the <pad> row, but CT2 starts the
@@ -225,8 +249,8 @@ def train(args):
             with torch.no_grad():
                 model.model.shared.weight[PAD].zero_()
             step += 1
-            tokens_seen += int((tgt != PAD).sum())
-            loss_acc += loss.item()
+            tokens_seen += n_tokens
+            loss_acc += loss
             if step % 200 == 0:
                 dt = time.time() - t0
                 print(f"step {step} ep {epoch} loss {loss_acc / 200:.3f} lr {lr_at(step):.2e} {tokens_seen / dt:,.0f} tgt-tok/s",
